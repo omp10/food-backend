@@ -189,7 +189,7 @@ export default function AllZonesMap() {
       "#f59e0b", // Orange
       "#ef4444", // Red
       "#8b5cf6", // Purple
-      "#ec4899", // Pink
+      "#0AA2A2", // Pink
       "#06b6d4", // Cyan
       "#84cc16", // Lime
     ]

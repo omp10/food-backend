@@ -11,7 +11,7 @@ import { Badge } from "@food/components/ui/badge"
 import { useProfile } from "@food/context/ProfileContext"
 import { toast } from "sonner"
 
-const ORANGE = "#EB590E"
+const ORANGE = "#0AA2A2"
 
 const getAddressId = (address) => address?.id || address?._id || ""
 

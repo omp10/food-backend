@@ -406,7 +406,7 @@ export default function NewOrderAcceptCard({
                 type="button"
                 onClick={() => void handleAccept()}
                 disabled={isAcceptingOrder}
-                className="w-full h-12 rounded-2xl bg-[#E11D48] hover:bg-[#BE185D] text-white font-black text-[14px] uppercase tracking-widest shadow-[0_8px_20px_rgba(225,29,72,0.3)] active:scale-[0.98] transition-all disabled:opacity-50 flex items-center justify-center"
+                className="w-full h-12 rounded-2xl bg-[#E11D48] hover:bg-[#088787] text-white font-black text-[14px] uppercase tracking-widest shadow-[0_8px_20px_rgba(225,29,72,0.3)] active:scale-[0.98] transition-all disabled:opacity-50 flex items-center justify-center"
               >
                 {isAcceptingOrder
                   ? "Accepting..."

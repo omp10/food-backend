@@ -358,11 +358,11 @@ export default function ProductDetail() {
               <h2 className="text-xl font-bold">Order</h2>
               {inCart ? (
                 <div className="flex items-center gap-4">
-                  <div className="flex items-center gap-2 border border-[#EB590E] rounded-lg">
+                  <div className="flex items-center gap-2 border border-[#0AA2A2] rounded-lg">
                     <Button
                       variant="ghost"
                       size="icon"
-                      className="h-10 w-10 hover:bg-[#FFF2EB]"
+                      className="h-10 w-10 hover:bg-[#E6F7F7]"
                       onClick={handleDecrease}
                     >
                       <Minus className="h-5 w-5" />
@@ -373,7 +373,7 @@ export default function ProductDetail() {
                     <Button
                       variant="ghost"
                       size="icon"
-                      className="h-10 w-10 hover:bg-[#FFF2EB]"
+                      className="h-10 w-10 hover:bg-[#E6F7F7]"
                       onClick={handleIncrease}
                     >
                       <Plus className="h-5 w-5" />

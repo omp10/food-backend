@@ -13,7 +13,7 @@ import {
 
 const SETTINGS_KEY = 'food_business_settings';
 const DEFAULT_MODULE_POWER_SCANNING = {
-  user: { themeColor: "#FA0272", fontFamily: "Poppins" },
+  user: { themeColor: "#0AA2A2", fontFamily: "Poppins" },
   restaurant: { themeColor: "#2563EB", fontFamily: "Poppins" },
   delivery: { themeColor: "#00B761", fontFamily: "Poppins" },
 };
@@ -37,14 +37,14 @@ const FONT_STACKS = {
 };
 
 const LEGACY_BRAND_HEXES = [
-  "#FA0272",
+  "#0AA2A2",
   "#00B761",
   "#2563EB",
   "#DC2626",
-  "#EB590E",
-  "#D94F0C",
+  "#0AA2A2",
+  "#088787",
   "#C44409",
-  "#FF8100",
+  "#0AA2A2",
 ];
 const LEGACY_BRAND_TAILWIND_COLORS = [
   "emerald-50", "emerald-100", "emerald-200", "emerald-300", "emerald-400", "emerald-500", "emerald-600", "emerald-700", "emerald-800", "emerald-900",
@@ -529,22 +529,22 @@ export const getCachedSettings = () => {
 
 /**
  * Get company name from business settings with fallback
- * @returns {string} Company name or default "SwitchEats Food"
+ * @returns {string} Company name or default "Appzeto Food"
  */
 export const getCompanyName = () => {
   const settings = getCachedSettings();
-  return settings?.companyName || "SwitchEats";
+  return settings?.companyName || "Appzeto Food";
 };
 
 /**
  * Get company name asynchronously (loads if not cached)
- * @returns {Promise<string>} Company name or default "SwitchEats Food"
+ * @returns {Promise<string>} Company name or default "Appzeto Food"
  */
 export const getCompanyNameAsync = async () => {
   try {
     const settings = await loadBusinessSettings();
-    return settings?.companyName || "SwitchEats";
+    return settings?.companyName || "Appzeto Food";
   } catch (error) {
-    return "SwitchEats";
+    return "Appzeto Food";
   }
 };

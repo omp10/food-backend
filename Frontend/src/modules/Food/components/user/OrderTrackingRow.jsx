@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 import { getOrderKey, getOrderStatusText } from "@food/hooks/useActiveOrderTracking";
 
 const CookingAnimation = memo(() => (
-  <div className="relative w-10 h-10 flex items-center justify-center rounded-xl bg-orange-50 border border-orange-100 overflow-visible shadow-[0_4px_12px_rgba(235,89,14,0.12)] shrink-0">
+  <div className="relative w-10 h-10 flex items-center justify-center rounded-xl bg-orange-50 border border-orange-100 overflow-visible shadow-[0_4px_12px_rgba(10,162,162,0.12)] shrink-0">
     <div className="absolute -top-2.5 flex gap-1">
       <motion.div animate={{ opacity: [0, 0.8, 0], y: [0, -6, -10], scale: [0.8, 1.1, 1] }} transition={{ duration: 1.5, repeat: Infinity, delay: 0, ease: "easeOut" }} className="w-1 h-2.5 bg-orange-400/60 rounded-full blur-[1px]" />
       <motion.div animate={{ opacity: [0, 0.8, 0], y: [0, -8, -12], scale: [0.8, 1.1, 1] }} transition={{ duration: 1.5, repeat: Infinity, delay: 0.5, ease: "easeOut" }} className="w-1 h-2.5 bg-orange-400/60 rounded-full blur-[1px]" />
@@ -35,7 +35,7 @@ function OrderTrackingRowInner({ order, timeRemaining, onDismiss, compact = fals
   const orderId = getOrderKey(order);
   const restaurantName = order.restaurant || order.restaurantName || "Restaurant";
   const statusText = getOrderStatusText(order);
-  const themeColor = "var(--module-theme-color, #EB590E)";
+  const themeColor = "var(--module-theme-color, #0AA2A2)";
 
   return (
     <motion.button
@@ -94,7 +94,7 @@ function OrderTrackingRowInner({ order, timeRemaining, onDismiss, compact = fals
         <div
           className="rounded-xl px-3 py-1.5 shrink-0 flex flex-col items-center justify-center border"
           style={{
-            background: "linear-gradient(135deg, var(--module-theme-color, #EB590E), rgba(var(--module-theme-rgb, 235,89,14), 0.84))",
+            background: "linear-gradient(135deg, var(--module-theme-color, #0AA2A2), rgba(var(--module-theme-rgb, 235,89,14), 0.84))",
             boxShadow: "0 6px 14px rgba(var(--module-theme-rgb, 235,89,14), 0.22)",
             borderColor: "rgba(var(--module-theme-rgb, 235,89,14), 0.3)",
           }}

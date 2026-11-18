@@ -12,9 +12,9 @@ import { resolveDeviceFcmToken, registerWebPushForCurrentModule } from "@food/ut
 import { useCompanyName } from "@food/hooks/useCompanyName"
 import { loadBusinessSettings, getModuleLogoUrl } from "@food/utils/businessSettings"
 import RestaurantPartnerHero from "@food/components/restaurant/auth/RestaurantPartnerHero"
-import quickSpicyLogo from "@food/assets/switcheats-logo.png"
+import quickSpicyLogo from "@food/assets/appzeto-food-logo.png"
 
-const THEME = "#FA0272"
+const THEME = "#0AA2A2"
 
 export default function RestaurantOTP() {
   const companyName = useCompanyName()
@@ -360,7 +360,7 @@ export default function RestaurantOTP() {
                         error
                           ? "border-red-300 bg-red-50"
                           : focusedIndex === index
-                            ? "border-[#FA0272] ring-4 ring-[#FA0272]/15"
+                            ? "border-[#0AA2A2] ring-4 ring-[#0AA2A2]/15"
                             : "border-gray-200"
                       }`}
                     />

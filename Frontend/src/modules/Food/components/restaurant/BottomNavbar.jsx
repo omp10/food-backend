@@ -19,7 +19,7 @@ export default function BottomNavbar({ onMenuClick }) {
           type="button"
           onClick={() => navigate("/restaurant")}
           className={`flex flex-col items-center gap-1 p-2 transition-colors ${
-            isActive("/restaurant") ? "text-[#ff8100]" : "text-gray-600"
+            isActive("/restaurant") ? "text-[#0AA2A2]" : "text-gray-600"
           }`}
         >
           <Home className="w-6 h-6" />
@@ -28,7 +28,7 @@ export default function BottomNavbar({ onMenuClick }) {
           type="button"
           onClick={() => navigate("/restaurant/orders")}
           className={`flex flex-col items-center gap-1 p-2 transition-colors ${
-            isActive("/restaurant/orders") ? "text-[#ff8100]" : "text-gray-600"
+            isActive("/restaurant/orders") ? "text-[#0AA2A2]" : "text-gray-600"
           }`}
         >
           <ShoppingBag className="w-6 h-6" />
@@ -37,13 +37,13 @@ export default function BottomNavbar({ onMenuClick }) {
           type="button"
           onClick={() => navigate("/restaurant/details")}
           className={`flex flex-col items-center gap-1 p-2 -mt-8 transition-colors ${
-            isActive("/restaurant/details") ? "text-[#ff8100]" : "text-gray-600"
+            isActive("/restaurant/details") ? "text-[#0AA2A2]" : "text-gray-600"
           }`}
         >
           <div
             className={`rounded-full p-3 shadow-lg border-2 transition-colors ${
               isActive("/restaurant/details")
-                ? "bg-[#ff8100] border-white"
+                ? "bg-[#0AA2A2] border-white"
                 : "bg-white border-gray-200"
             }`}
           >
@@ -58,7 +58,7 @@ export default function BottomNavbar({ onMenuClick }) {
           type="button"
           onClick={() => navigate("/restaurant/wallet")}
           className={`flex flex-col items-center gap-1 p-2 transition-colors ${
-            isActive("/restaurant/wallet") ? "text-[#ff8100]" : "text-gray-600"
+            isActive("/restaurant/wallet") ? "text-[#0AA2A2]" : "text-gray-600"
           }`}
         >
           <Wallet className="w-6 h-6" />
@@ -77,7 +77,7 @@ export default function BottomNavbar({ onMenuClick }) {
             navigate("/restaurant/food/all")
           }}
           className={`flex flex-col items-center gap-1 p-2 transition-colors ${
-            isActive("/restaurant/food/all") ? "text-[#ff8100]" : "text-gray-600"
+            isActive("/restaurant/food/all") ? "text-[#0AA2A2]" : "text-gray-600"
           }`}
         >
           <Menu className="w-6 h-6" />

@@ -997,13 +997,13 @@ export default function Under250() {
             className="flex items-center gap-2 cursor-pointer group max-w-[70%]"
             onClick={openLocationSelector}
           >
-            <div className="bg-[#FA0272]/10 p-2 rounded-full border border-[#FA0272]/20">
-              <MapPin className="h-[18px] w-[18px] text-[#FA0272]" />
+            <div className="bg-[#0AA2A2]/10 p-2 rounded-full border border-[#0AA2A2]/20">
+              <MapPin className="h-[18px] w-[18px] text-[#0AA2A2]" />
             </div>
             <div className="flex flex-col min-w-0">
               <div className="flex items-center gap-1 group-hover:translate-x-0.5 transition-transform">
                 <span className="text-[10px] font-bold text-gray-500 tracking-wider uppercase">Location</span>
-                <ChevronDown className="h-3 w-3 text-[#FA0272]" />
+                <ChevronDown className="h-3 w-3 text-[#0AA2A2]" />
               </div>
               <span className="text-sm font-bold text-gray-900 dark:text-white truncate">
                 {displayLocation}
@@ -1021,7 +1021,7 @@ export default function Under250() {
             <Link to="/user/cart" className="flex items-center justify-center h-8 w-8 sm:h-[38px] sm:w-[38px] relative rounded-full bg-gray-100/80 dark:bg-gray-800 border border-gray-200/60 dark:border-gray-700 shadow-sm transition hover:bg-gray-200 active:scale-95">
               <ShoppingCart className="h-[15px] w-[15px] sm:h-[18px] sm:w-[18px] text-gray-800 dark:text-gray-200" strokeWidth={2} />
               {cartCount > 0 && (
-                <span className="absolute -top-1 -right-1 w-[16px] h-[16px] sm:w-[18px] sm:h-[18px] bg-[#EB590E] rounded-full flex items-center justify-center ring-2 ring-white dark:ring-[#0a0a0a]">
+                <span className="absolute -top-1 -right-1 w-[16px] h-[16px] sm:w-[18px] sm:h-[18px] bg-[#0AA2A2] rounded-full flex items-center justify-center ring-2 ring-white dark:ring-[#0a0a0a]">
                   <span className="text-[9px] font-bold text-white">{cartCount > 99 ? "99+" : cartCount}</span>
                 </span>
               )}
@@ -1072,7 +1072,7 @@ export default function Under250() {
                   resetBannerAutoSlide()
                 }}
                 className={`transition-all duration-300 rounded-full h-1.5 ${
-                  currentBannerIndex === index ? "w-6 bg-[#FA0272]" : "w-1.5 bg-black/20"
+                  currentBannerIndex === index ? "w-6 bg-[#0AA2A2]" : "w-1.5 bg-black/20"
                 }`}
               />
             ))}
@@ -1101,7 +1101,7 @@ export default function Under250() {
                 whileTap={{ scale: 0.95 }}
                 transition={{ type: "spring", stiffness: 300, damping: 20 }}
               >
-                <div className={`w-14 h-14 sm:w-20 sm:h-20 md:w-24 md:h-24 rounded-full overflow-hidden shadow-md transition-all ${!activeCategory ? 'ring-2 ring-[#EB590E] ring-offset-2' : ''}`}>
+                <div className={`w-14 h-14 sm:w-20 sm:h-20 md:w-24 md:h-24 rounded-full overflow-hidden shadow-md transition-all ${!activeCategory ? 'ring-2 ring-[#0AA2A2] ring-offset-2' : ''}`}>
                   <OptimizedImage
                     src={offerImage}
                     alt="All"
@@ -1111,7 +1111,7 @@ export default function Under250() {
                     placeholder="blur"
                   />
                 </div>
-                <span className={`text-xs sm:text-sm md:text-base font-semibold text-gray-800 dark:text-gray-200 text-center pb-1 ${!activeCategory ? 'text-[#EB590E]' : ''}`}>
+                <span className={`text-xs sm:text-sm md:text-base font-semibold text-gray-800 dark:text-gray-200 text-center pb-1 ${!activeCategory ? 'text-[#0AA2A2]' : ''}`}>
                   All
                 </span>
               </motion.div>
@@ -1126,7 +1126,7 @@ export default function Under250() {
                     whileTap={{ scale: 0.95 }}
                     transition={{ type: "spring", stiffness: 300, damping: 20 }}
                   >
-                    <div className={`w-14 h-14 sm:w-20 sm:h-20 md:w-24 md:h-24 rounded-full overflow-hidden shadow-md transition-all ${isActive ? 'ring-2 ring-[#EB590E] ring-offset-2' : ''}`}>
+                    <div className={`w-14 h-14 sm:w-20 sm:h-20 md:w-24 md:h-24 rounded-full overflow-hidden shadow-md transition-all ${isActive ? 'ring-2 ring-[#0AA2A2] ring-offset-2' : ''}`}>
                       <OptimizedImage
                         src={category.image}
                         alt={category.name}
@@ -1136,7 +1136,7 @@ export default function Under250() {
                         placeholder="blur"
                       />
                     </div>
-                    <span className={`text-xs sm:text-sm md:text-base font-semibold text-gray-800 dark:text-gray-200 text-center pb-1 ${isActive ? 'text-[#EB590E]' : ''}`}>
+                    <span className={`text-xs sm:text-sm md:text-base font-semibold text-gray-800 dark:text-gray-200 text-center pb-1 ${isActive ? 'text-[#0AA2A2]' : ''}`}>
                       {category.name.length > 7 ? `${category.name.slice(0, 7)}...` : category.name}
                     </span>
                   </motion.div>
@@ -1163,7 +1163,7 @@ export default function Under250() {
               variant="outline"
               onClick={() => setUnder30MinsFilter(!under30MinsFilter)}
               className={`h-8 sm:h-9 md:h-10 px-3 sm:px-4 md:px-5 rounded-md flex items-center gap-1.5 whitespace-nowrap flex-shrink-0 font-medium transition-all text-sm md:text-base ${under30MinsFilter
-                ? 'bg-[#EB590E] text-white border border-[#EB590E] hover:bg-[#D94F0C]'
+                ? 'bg-[#0AA2A2] text-white border border-[#0AA2A2] hover:bg-[#088787]'
                 : 'bg-white dark:bg-[#1a1a1a] border border-gray-200 dark:border-gray-800 hover:bg-gray-50 dark:hover:bg-gray-800 text-gray-600 dark:text-gray-300'
                 }`}
             >
@@ -1207,13 +1207,13 @@ export default function Under250() {
                     <div
                       className="flex items-center gap-1 text-white px-1 py-1 md:px-2 md:py-1.5 lg:px-3 lg:py-2 rounded-full"
                       style={{
-                        backgroundColor: "var(--module-theme-color, #FA0272)",
+                        backgroundColor: "var(--module-theme-color, #0AA2A2)",
                         boxShadow: "0 6px 14px rgba(var(--module-theme-rgb, 250,2,114), 0.30)",
                       }}
                     >
                       <div
                         className="bg-white px-1 py-1 md:px-1.5 md:py-1.5 lg:px-2 lg:py-2 rounded-full"
-                        style={{ color: "var(--module-theme-color, #FA0272)" }}
+                        style={{ color: "var(--module-theme-color, #0AA2A2)" }}
                       >
                         <Star className="h-3.5 w-3.5 md:h-4 md:w-4 lg:h-5 lg:w-5 fill-current text-current" />
                       </div>
@@ -1314,7 +1314,7 @@ export default function Under250() {
                                     <Button
                                       variant={"outline"}
                                       size="sm"
-                                      className="bg-[#FFF2EB] text-[#EB590E] border-[#EB590E] hover:bg-[#EB590E] hover:text-white h-7 md:h-8 lg:h-9 px-3 md:px-4 lg:px-5 text-xs md:text-sm lg:text-base"
+                                      className="bg-[#E6F7F7] text-[#0AA2A2] border-[#0AA2A2] hover:bg-[#0AA2A2] hover:text-white h-7 md:h-8 lg:h-9 px-3 md:px-4 lg:px-5 text-xs md:text-sm lg:text-base"
                                     >
                                       View cart
                                     </Button>
@@ -1326,7 +1326,7 @@ export default function Under250() {
                                     disabled={shouldShowGrayscale}
                                     className={`h-7 md:h-8 lg:h-9 px-3 md:px-4 lg:px-5 text-xs md:text-sm lg:text-base ${shouldShowGrayscale
                                       ? 'bg-gray-100 dark:bg-gray-800 text-gray-400 border-gray-300 dark:border-gray-700 cursor-not-allowed opacity-50'
-                                      : 'bg-[#FFF2EB] text-[#EB590E] border-[#EB590E] hover:bg-[#EB590E] hover:text-white'
+                                      : 'bg-[#E6F7F7] text-[#0AA2A2] border-[#0AA2A2] hover:bg-[#0AA2A2] hover:text-white'
                                       }`}
                                     onClick={(e) => {
                                       e.stopPropagation()
@@ -1397,7 +1397,7 @@ export default function Under250() {
                 <h2 className="text-lg md:text-xl lg:text-2xl font-bold text-gray-900 dark:text-white">Sort By</h2>
                 <button
                   onClick={handleClearAll}
-                  className="text-[#EB590E] dark:text-[#F97316] font-medium text-sm md:text-base"
+                  className="text-[#0AA2A2] dark:text-[#0AA2A2] font-medium text-sm md:text-base"
                 >
                   Clear all
                 </button>
@@ -1411,11 +1411,11 @@ export default function Under250() {
                       key={option.id || 'relevance'}
                       onClick={() => setDraftSelectedSort(option.id)}
                       className={`px-4 md:px-5 lg:px-6 py-3 md:py-4 rounded-xl border text-left transition-colors ${draftSelectedSort === option.id
-                        ? 'border-[#EB590E] bg-[#FFF2EB] dark:bg-orange-900/20'
-                        : 'border-gray-200 dark:border-gray-800 hover:border-[#EB590E]'
+                        ? 'border-[#0AA2A2] bg-[#E6F7F7] dark:bg-orange-900/20'
+                        : 'border-gray-200 dark:border-gray-800 hover:border-[#0AA2A2]'
                         }`}
                     >
-                      <span className={`text-sm md:text-base lg:text-lg font-medium ${draftSelectedSort === option.id ? 'text-[#EB590E] dark:text-[#F97316]' : 'text-gray-700 dark:text-gray-300'}`}>
+                      <span className={`text-sm md:text-base lg:text-lg font-medium ${draftSelectedSort === option.id ? 'text-[#0AA2A2] dark:text-[#0AA2A2]' : 'text-gray-700 dark:text-gray-300'}`}>
                         {option.label}
                       </span>
                     </button>
@@ -1433,7 +1433,7 @@ export default function Under250() {
                 </button>
                 <button
                   onClick={handleApply}
-                  className="flex-1 py-3 md:py-4 font-semibold rounded-xl transition-colors text-sm md:text-base bg-[#EB590E] text-white hover:bg-[#D94F0C]"
+                  className="flex-1 py-3 md:py-4 font-semibold rounded-xl transition-colors text-sm md:text-base bg-[#0AA2A2] text-white hover:bg-[#088787]"
                 >
                   Apply
                 </button>
@@ -1578,7 +1578,7 @@ export default function Under250() {
                 {selectedItem.customisable && (
                   <div className="flex items-center gap-2 mb-4">
                     <div className="flex-1 h-0.5 bg-gray-200 rounded-full overflow-hidden">
-                      <div className="h-full bg-[#EB590E] rounded-full" style={{ width: '50%' }} />
+                      <div className="h-full bg-[#0AA2A2] rounded-full" style={{ width: '50%' }} />
                     </div>
                     <span className="text-xs text-gray-600 dark:text-gray-400 font-medium whitespace-nowrap">
                       highly reordered
@@ -1604,7 +1604,7 @@ export default function Under250() {
               </div>
 
               {/* Bottom Action Bar */}
-              <div className={`border-t px-4 md:px-6 lg:px-8 xl:px-10 py-4 md:py-5 lg:py-6 bg-white dark:bg-[#1a1a1a] ${hasFoodVariants(selectedItem) ? "border-[#EB590E]/10 dark:border-[#EB590E]/20" : "border-gray-200 dark:border-gray-800"}`}>
+              <div className={`border-t px-4 md:px-6 lg:px-8 xl:px-10 py-4 md:py-5 lg:py-6 bg-white dark:bg-[#1a1a1a] ${hasFoodVariants(selectedItem) ? "border-[#0AA2A2]/10 dark:border-[#0AA2A2]/20" : "border-gray-200 dark:border-gray-800"}`}>
                 {hasFoodVariants(selectedItem) && (
                   <div className="mb-3 md:mb-4 flex items-center justify-between rounded-xl bg-gray-50 dark:bg-[#222222] px-3 md:px-4 py-2 md:py-2.5">
                     <span className="text-xs md:text-sm font-medium text-gray-500 dark:text-gray-400">
@@ -1618,7 +1618,7 @@ export default function Under250() {
                 <div className="flex items-center gap-4 md:gap-5 lg:gap-6">
                   {/* Quantity Selector */}
                   <div className={`flex items-center gap-3 md:gap-4 lg:gap-5 rounded-xl md:rounded-2xl px-3 md:px-4 lg:px-5 h-[44px] md:h-[50px] lg:h-[56px] ${hasFoodVariants(selectedItem)
-                    ? "border-2 border-[#EB590E]/25 bg-[#FFF7F2] dark:bg-[#EB590E]/5"
+                    ? "border-2 border-[#0AA2A2]/25 bg-[#FFF7F2] dark:bg-[#0AA2A2]/5"
                     : "border-2 border-gray-300 dark:border-gray-700"
                     } ${shouldShowGrayscale ? "opacity-50" : ""}`}>
                     <button
@@ -1689,7 +1689,7 @@ export default function Under250() {
                     className={`flex-1 h-[44px] md:h-[50px] lg:h-[56px] rounded-xl md:rounded-2xl font-semibold flex items-center justify-center gap-2 text-sm md:text-base lg:text-lg shadow-lg border-0 ${shouldShowGrayscale
                       ? '!bg-gray-300 dark:!bg-gray-700 !text-gray-500 dark:!text-gray-600 cursor-not-allowed opacity-50 shadow-none'
                       : hasFoodVariants(selectedItem)
-                        ? '!bg-[#EB590E] hover:!bg-[#D94F0C] !text-white shadow-[0_8px_20px_-8px_rgba(235,89,14,0.65)]'
+                        ? '!bg-[#0AA2A2] hover:!bg-[#088787] !text-white shadow-[0_8px_20px_-8px_rgba(10,162,162,0.65)]'
                         : '!bg-red-500 hover:!bg-red-600 dark:!bg-red-600 dark:hover:!bg-red-700 !text-white shadow-red-500/25'
                       }`}
                     onClick={(e) => {
@@ -1793,7 +1793,7 @@ export default function Under250() {
                   <button
                     key={option.id}
                     onClick={() => handleShareOption(option.id)}
-                    className="rounded-2xl border border-gray-200 dark:border-gray-700 px-4 py-3 text-sm font-medium text-gray-800 dark:text-gray-200 hover:border-[#EB590E] hover:text-[#EB590E] transition-colors"
+                    className="rounded-2xl border border-gray-200 dark:border-gray-700 px-4 py-3 text-sm font-medium text-gray-800 dark:text-gray-200 hover:border-[#0AA2A2] hover:text-[#0AA2A2] transition-colors"
                   >
                     {option.label}
                   </button>

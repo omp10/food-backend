@@ -749,8 +749,8 @@ export default function DeliveryHomeV2({ tab = 'feed' }) {
                   <div className="grid grid-cols-2 gap-3 w-full">
                     <div className="bg-[#111111]/95 backdrop-blur-md rounded-[24px] p-4 border border-white/10 shadow-[0_8px_32px_rgba(0,0,0,0.4)] flex flex-col justify-between h-[100px]">
                       <div className="flex items-center gap-2">
-                        <div className="w-6 h-6 rounded-full bg-[#f97316]/20 flex items-center justify-center">
-                          <Navigation2 className="w-3.5 h-3.5 text-[#f97316] rotate-45" />
+                        <div className="w-6 h-6 rounded-full bg-[#0AA2A2]/20 flex items-center justify-center">
+                          <Navigation2 className="w-3.5 h-3.5 text-[#0AA2A2] rotate-45" />
                         </div>
                         <span className="text-[10px] text-gray-400 font-bold uppercase tracking-widest">{distanceLabel}</span>
                       </div>

@@ -100,13 +100,13 @@ export const initRazorpayPayment = async (options) => {
       amount: options.amount,
       currency: options.currency || 'INR',
       order_id: options.order_id,
-      name: options.name || 'Switcheats',
+      name: options.name || 'Appzeto Food',
       description: options.description || 'Order Payment',
-      image: options.image || '/switcheats-logo.png',
+      image: options.image || '/appzeto-food-logo.png',
       prefill: options.prefill || {},
       notes: options.notes || {},
       theme: {
-        color: options.theme?.color || '#E23744'
+        color: options.theme?.color || '#0AA2A2'
       },
       handler: function(response) {
         restoreIfNeeded();

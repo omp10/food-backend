@@ -7,6 +7,7 @@ import {
   Zap, Award, ShieldCheck, TrendingUp, ArrowUpRight, Map,
   Users, Percent, Heart, Sparkles, X, Home, Store, Bike, Loader2
 } from "lucide-react";
+import appzetoLogo from "@food/assets/appzeto-food-logo.png";
 import { APP_CONFIG } from "../config/constants"; // Adjust path if needed
 import apiClient, { restaurantAPI } from "../services/api";
 
@@ -188,7 +189,7 @@ export default function LandingPage() {
   const rotatePhone = useTransform(scrollYProgress, [0.2, 0.4], [10, 0]);
 
   return (
-    <div ref={containerRef} className="bg-[#FCFBFA] min-h-screen w-full max-w-full text-slate-900 font-sans selection:bg-[#FA0272] selection:text-white overflow-x-hidden relative">
+    <div ref={containerRef} className="bg-[#FCFBFA] min-h-screen w-full max-w-full text-slate-900 font-sans selection:bg-[#0AA2A2] selection:text-white overflow-x-hidden relative">
 
       {/* Refined, Subtler Lighting */}
       <div className="absolute top-0 right-0 w-[40vw] h-[40vw] bg-pink-500/10 rounded-full blur-[120px] pointer-events-none z-0" />
@@ -196,30 +197,29 @@ export default function LandingPage() {
 
       {/* Header */}
       <header className="absolute top-0 w-full z-50 px-6 py-8 md:px-12 lg:px-20 flex items-center justify-between bg-transparent">
-        <div className="text-2xl font-black text-slate-900 tracking-tighter relative z-50">
-          {APP_CONFIG?.NAME || "BRAND"}
-          <span className="text-[#FA0272]">.</span>
+        <div className="relative z-50">
+          <img src={appzetoLogo} alt={APP_CONFIG?.NAME || "Appzeto Food"} className="h-10 md:h-12 w-auto" />
         </div>
         <nav className="flex items-center gap-1.5 bg-white/50 backdrop-blur-md border border-slate-200/30 p-1 rounded-full shadow-lg shadow-slate-900/5 relative z-50">
           <a
             href="/"
-            className="group flex items-center gap-2 px-3 py-2 md:px-4 md:py-2 rounded-full text-xs font-bold text-slate-700 hover:text-[#FA0272] hover:bg-white/80 transition-all duration-300 shadow-sm hover:shadow-md hover:-translate-y-0.5"
+            className="group flex items-center gap-2 px-3 py-2 md:px-4 md:py-2 rounded-full text-xs font-bold text-slate-700 hover:text-[#0AA2A2] hover:bg-white/80 transition-all duration-300 shadow-sm hover:shadow-md hover:-translate-y-0.5"
           >
-            <Home className="w-4 h-4 md:w-3.5 md:h-3.5 text-slate-500 group-hover:text-[#FA0272] transition-colors" />
+            <Home className="w-4 h-4 md:w-3.5 md:h-3.5 text-slate-500 group-hover:text-[#0AA2A2] transition-colors" />
             <span className="hidden md:inline">Home</span>
           </a>
           <button
             onClick={() => setIsRestaurantOpen(true)}
-            className="group flex items-center gap-2 px-3 py-2 md:px-4 md:py-2 rounded-full text-xs font-bold text-slate-700 hover:text-[#FA0272] hover:bg-white/80 transition-all duration-300 shadow-sm hover:shadow-md hover:-translate-y-0.5 cursor-pointer"
+            className="group flex items-center gap-2 px-3 py-2 md:px-4 md:py-2 rounded-full text-xs font-bold text-slate-700 hover:text-[#0AA2A2] hover:bg-white/80 transition-all duration-300 shadow-sm hover:shadow-md hover:-translate-y-0.5 cursor-pointer"
           >
-            <Store className="w-4 h-4 md:w-3.5 md:h-3.5 text-slate-500 group-hover:text-[#FA0272] transition-colors" />
+            <Store className="w-4 h-4 md:w-3.5 md:h-3.5 text-slate-500 group-hover:text-[#0AA2A2] transition-colors" />
             <span className="hidden md:inline">Restaurant Partner</span>
           </button>
           <button
             onClick={() => setIsDeliveryOpen(true)}
-            className="group flex items-center gap-2 px-3 py-2 md:px-4 md:py-2 rounded-full text-xs font-bold text-slate-700 hover:text-[#FA0272] hover:bg-white/80 transition-all duration-300 shadow-sm hover:shadow-md hover:-translate-y-0.5 cursor-pointer"
+            className="group flex items-center gap-2 px-3 py-2 md:px-4 md:py-2 rounded-full text-xs font-bold text-slate-700 hover:text-[#0AA2A2] hover:bg-white/80 transition-all duration-300 shadow-sm hover:shadow-md hover:-translate-y-0.5 cursor-pointer"
           >
-            <Bike className="w-4 h-4 md:w-3.5 md:h-3.5 text-slate-500 group-hover:text-[#FA0272] transition-colors" />
+            <Bike className="w-4 h-4 md:w-3.5 md:h-3.5 text-slate-500 group-hover:text-[#0AA2A2] transition-colors" />
             <span className="hidden md:inline">Delivery Partner</span>
           </button>
         </nav>
@@ -234,7 +234,7 @@ export default function LandingPage() {
           <div className="col-span-1 flex flex-col justify-center z-20 h-full relative">
 
             <div className="overflow-hidden mb-6">
-              <motion.div custom={0} initial="hidden" animate="visible" variants={textReveal} className="inline-flex items-center gap-2 text-[#FA0272] font-bold tracking-widest uppercase text-xs bg-[#FA0272]/10 px-4 py-2 rounded-full">
+              <motion.div custom={0} initial="hidden" animate="visible" variants={textReveal} className="inline-flex items-center gap-2 text-[#0AA2A2] font-bold tracking-widest uppercase text-xs bg-[#0AA2A2]/10 px-4 py-2 rounded-full">
                 <Award className="w-4 h-4" /> Michelin-Level Experience at Home
               </motion.div>
             </div>
@@ -247,14 +247,14 @@ export default function LandingPage() {
               </div>
               <div className="overflow-hidden pb-4">
                 <motion.div custom={2} initial="hidden" animate="visible" variants={textReveal} className="flex items-center gap-4 lg:gap-8">
-                  <span className="text-transparent bg-clip-text bg-gradient-to-br from-[#FA0272] to-pink-600">SWITCHEATS?</span>
+                  <span className="text-transparent bg-clip-text bg-gradient-to-br from-[#0AA2A2] to-pink-600">APPZETO FOOD?</span>
                 </motion.div>
               </div>
             </h1>
 
             <div className="overflow-hidden mt-4 lg:mt-6 max-w-xl">
               <motion.p custom={3} initial="hidden" animate="visible" variants={textReveal} className="text-base lg:text-lg text-slate-600 font-light leading-relaxed">
-                SwitchEats is a next-generation food delivery platform built with a mission to create fairness and transparency in the food ecosystem. Unlike traditional platforms, we operate on a lifetime 0% commission model, ensuring that restaurant partners keep every hard-earned penny of their revenue.
+                Appzeto Food is a next-generation food delivery platform built with a mission to create fairness and transparency in the food ecosystem. Unlike traditional platforms, we operate on a lifetime 0% commission model, ensuring that restaurant partners keep every hard-earned penny of their revenue.
               </motion.p>
             </div>
 
@@ -262,7 +262,7 @@ export default function LandingPage() {
               <motion.div custom={4} initial="hidden" animate="visible" variants={textReveal}>
                 <button
                   onClick={() => setIsAboutOpen(true)}
-                  className="group flex items-center gap-3 bg-slate-900 hover:bg-[#FA0272] text-white px-8 py-4 rounded-full font-bold text-sm transition-all duration-500 hover:shadow-xl hover:shadow-[#FA0272]/20 cursor-pointer"
+                  className="group flex items-center gap-3 bg-slate-900 hover:bg-[#0AA2A2] text-white px-8 py-4 rounded-full font-bold text-sm transition-all duration-500 hover:shadow-xl hover:shadow-[#0AA2A2]/20 cursor-pointer"
                 >
                   Learn More About Our Mission
                   <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
@@ -316,19 +316,19 @@ export default function LandingPage() {
         <div className="grid lg:grid-cols-2 gap-20 items-center">
 
           <div className="space-y-8">
-            <span className="inline-block text-xs font-black tracking-[0.3em] text-[#FA0272] uppercase bg-pink-50 border border-pink-100 rounded-full px-3 py-1">
-              About SwitchEats
+            <span className="inline-block text-xs font-black tracking-[0.3em] text-[#0AA2A2] uppercase bg-pink-50 border border-pink-100 rounded-full px-3 py-1">
+              About Appzeto Food
             </span>
             <h3 className="text-5xl lg:text-7xl font-black leading-[1.1] tracking-tight text-slate-900">
               Empowering partners, <br /><span className="italic text-slate-500 font-light">restoring trust.</span>
             </h3>
             <p className="text-lg md:text-xl text-slate-600 leading-relaxed font-light max-w-lg">
-              Unlike traditional delivery apps that squeeze restaurant margins, SwitchEats works on a lifetime 0% commission model. We believe in creating a balanced, fair, and growth-oriented food ecosystem.
+              Unlike traditional delivery apps that squeeze restaurant margins, Appzeto Food works on a lifetime 0% commission model. We believe in creating a balanced, fair, and growth-oriented food ecosystem.
             </p>
             <div className="pt-2">
               <button
                 onClick={() => setIsAboutOpen(true)}
-                className="group inline-flex items-center gap-2.5 text-slate-900 hover:text-[#FA0272] font-bold text-sm tracking-wide uppercase transition-colors"
+                className="group inline-flex items-center gap-2.5 text-slate-900 hover:text-[#0AA2A2] font-bold text-sm tracking-wide uppercase transition-colors"
               >
                 Read Our Story <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </button>
@@ -346,7 +346,7 @@ export default function LandingPage() {
           </div>
 
           <div className="relative h-[400px] lg:h-[600px] rounded-[2.5rem] overflow-hidden group shadow-2xl border-4 border-white">
-            <div className="absolute inset-0 bg-[#FA0272] mix-blend-overlay opacity-10 z-10 group-hover:opacity-0 transition-opacity duration-700" />
+            <div className="absolute inset-0 bg-[#0AA2A2] mix-blend-overlay opacity-10 z-10 group-hover:opacity-0 transition-opacity duration-700" />
             <img
               src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?q=80&w=1000&auto=format&fit=crop"
               alt="Chef working"
@@ -376,8 +376,8 @@ export default function LandingPage() {
                   <div className="absolute bottom-0 w-full h-[50%] bg-gradient-to-t from-white via-white to-transparent p-6 flex flex-col justify-end">
                     <div className="w-12 h-1 bg-slate-200 rounded-full mb-6 mx-auto" />
                     <h4 className="text-2xl font-black text-slate-900 mb-1">Sushi Masterclass</h4>
-                    <p className="text-slate-500 text-xs font-semibold mb-4">Japanese • 4.9 <Star className="inline w-3 h-3 text-[#FA0272] fill-[#FA0272] mb-0.5" /></p>
-                    <button className="w-full bg-slate-900 text-white py-3.5 rounded-2xl font-bold hover:bg-[#FA0272] transition-colors duration-300 text-sm shadow-md">
+                    <p className="text-slate-500 text-xs font-semibold mb-4">Japanese • 4.9 <Star className="inline w-3 h-3 text-[#0AA2A2] fill-[#0AA2A2] mb-0.5" /></p>
+                    <button className="w-full bg-slate-900 text-white py-3.5 rounded-2xl font-bold hover:bg-[#0AA2A2] transition-colors duration-300 text-sm shadow-md">
                       Track Delivery
                     </button>
                   </div>
@@ -391,7 +391,7 @@ export default function LandingPage() {
                 className="absolute -right-8 sm:-right-12 top-32 bg-white border border-slate-200/60 p-4 rounded-2xl shadow-xl flex items-center gap-3.5 z-20"
               >
                 <div className="w-10 h-10 rounded-full bg-pink-50 flex items-center justify-center shrink-0">
-                  <Clock className="w-5 h-5 text-[#FA0272]" />
+                  <Clock className="w-5 h-5 text-[#0AA2A2]" />
                 </div>
                 <div>
                   <p className="text-[10px] text-slate-400 font-bold uppercase tracking-wider">Arriving In</p>
@@ -403,7 +403,7 @@ export default function LandingPage() {
 
           {/* App Info Column */}
           <div className="flex-1 space-y-8 order-1 lg:order-2">
-            <span className="inline-block text-xs font-black tracking-[0.3em] text-[#FA0272] uppercase bg-pink-50 border border-pink-100 rounded-full px-3 py-1">
+            <span className="inline-block text-xs font-black tracking-[0.3em] text-[#0AA2A2] uppercase bg-pink-50 border border-pink-100 rounded-full px-3 py-1">
               Mobile Experience
             </span>
             <h3 className="text-5xl lg:text-7xl font-black leading-[1.1] tracking-tight text-slate-900">
@@ -417,7 +417,7 @@ export default function LandingPage() {
                 href="https://apps.apple.com/in/app/switcheats/id6766444150"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center justify-center gap-3 bg-slate-900 text-white hover:bg-[#FA0272] px-8 py-4 rounded-2xl font-bold transition-all duration-300 text-sm shadow-md shadow-slate-900/10 cursor-pointer"
+                className="flex items-center justify-center gap-3 bg-slate-900 text-white hover:bg-[#0AA2A2] px-8 py-4 rounded-2xl font-bold transition-all duration-300 text-sm shadow-md shadow-slate-900/10 cursor-pointer"
               >
                 <Apple className="w-5 h-5" /> App Store
               </a>
@@ -442,7 +442,7 @@ export default function LandingPage() {
           className="absolute inset-0 transition-all duration-1000 ease-out pointer-events-none opacity-40 blur-[150px]"
           style={{
             background: `radial-gradient(circle at 50% 50%, ${
-              activeCraving === 0 ? '#FA0272' : activeCraving === 1 ? '#EB590E' : '#EAB308'
+              activeCraving === 0 ? '#0AA2A2' : activeCraving === 1 ? '#0AA2A2' : '#EAB308'
             } 0%, transparent 60%)`
           }}
         />
@@ -454,12 +454,12 @@ export default function LandingPage() {
           
           {/* Section Header */}
           <div className="text-center mb-24">
-            <span className="inline-flex items-center gap-2 text-[10px] font-black tracking-[0.35em] text-[#FA0272] uppercase bg-[#FA0272]/10 border border-[#FA0272]/30 rounded-full px-4 py-2 mb-6">
-              <span className="h-1.5 w-1.5 rounded-full bg-[#FA0272] animate-ping" />
+            <span className="inline-flex items-center gap-2 text-[10px] font-black tracking-[0.35em] text-[#0AA2A2] uppercase bg-[#0AA2A2]/10 border border-[#0AA2A2]/30 rounded-full px-4 py-2 mb-6">
+              <span className="h-1.5 w-1.5 rounded-full bg-[#0AA2A2] animate-ping" />
               Midnight Gastronomy
             </span>
             <h3 className="text-5xl md:text-7xl lg:text-8xl font-black tracking-tight text-white mb-6">
-              Late Night <span className="text-transparent bg-clip-text bg-gradient-to-r from-slate-200 via-slate-400 to-[#FA0272] italic font-light">Cravings.</span>
+              Late Night <span className="text-transparent bg-clip-text bg-gradient-to-r from-slate-200 via-slate-400 to-[#0AA2A2] italic font-light">Cravings.</span>
             </h3>
             <p className="text-slate-400 max-w-xl mx-auto text-sm md:text-base font-light leading-relaxed">
               Curated epicurean experiences crafted for the midnight hours. Fully active between 11:00 PM and 4:00 AM.
@@ -478,7 +478,7 @@ export default function LandingPage() {
                   num: "01",
                   time: "15-20 min", 
                   desc: "Double-patty dry-aged Wagyu beef, aged cheddar melt, caramelized onion jam, and truffle aioli on toasted brioche.",
-                  color: "#FA0272",
+                  color: "#0AA2A2",
                   ingredients: ["🧀 Cheddar", "🧅 Onion Jam", "🍞 Brioche", "🍄 Truffle"]
                 },
                 { 
@@ -487,7 +487,7 @@ export default function LandingPage() {
                   num: "02",
                   time: "20-30 min", 
                   desc: "Rich 12-hour pork bone broth, hand-pulled noodles, spicy tare, pork chashu, and soy-cured soft egg.",
-                  color: "#EB590E",
+                  color: "#0AA2A2",
                   ingredients: ["🥚 Cured Egg", "🥩 Chashu", "🧅 Scallions", "🌶️ Chili Tare"]
                 },
                 { 
@@ -577,7 +577,7 @@ export default function LandingPage() {
               <div 
                 className="absolute bottom-12 w-[350px] md:w-[480px] h-[35px] rounded-full blur-[40px] opacity-40 transition-all duration-1000 ease-out"
                 style={{
-                  background: activeCraving === 0 ? '#FA0272' : activeCraving === 1 ? '#EB590E' : '#EAB308'
+                  background: activeCraving === 0 ? '#0AA2A2' : activeCraving === 1 ? '#0AA2A2' : '#EAB308'
                 }}
               />
 
@@ -643,7 +643,7 @@ export default function LandingPage() {
         {/* Section Header */}
         <div className="mb-12 md:mb-16 flex flex-col md:flex-row md:items-end justify-between gap-8">
           <div>
-            <span className="inline-block text-xs font-black tracking-[0.3em] text-[#FA0272] uppercase bg-[#FA0272]/10 border border-[#FA0272]/20 rounded-full px-4 py-1.5 mb-6">
+            <span className="inline-block text-xs font-black tracking-[0.3em] text-[#0AA2A2] uppercase bg-[#0AA2A2]/10 border border-[#0AA2A2]/20 rounded-full px-4 py-1.5 mb-6">
               The Experience
             </span>
             <h2 className="text-4xl lg:text-6xl font-black leading-[0.95] tracking-tighter text-slate-900">
@@ -698,8 +698,8 @@ export default function LandingPage() {
               variants={gridVariants}
               className="group relative flex-1 min-h-[250px] md:min-h-0 rounded-[2rem] overflow-hidden bg-white border border-slate-200 shadow-xl shadow-slate-200/50 p-6 md:p-8 flex flex-col justify-between hover:shadow-2xl hover:-translate-y-1 transition-all duration-500"
             >
-              <div className="w-12 h-12 bg-pink-50 rounded-xl flex items-center justify-center border border-pink-100 group-hover:bg-[#FA0272] transition-colors duration-500">
-                <Map className="w-5 h-5 text-[#FA0272] group-hover:text-white transition-colors duration-500" />
+              <div className="w-12 h-12 bg-pink-50 rounded-xl flex items-center justify-center border border-pink-100 group-hover:bg-[#0AA2A2] transition-colors duration-500">
+                <Map className="w-5 h-5 text-[#0AA2A2] group-hover:text-white transition-colors duration-500" />
               </div>
               <div>
                 <h3 className="text-xl md:text-2xl font-black text-slate-900 mb-2 tracking-tight">Surgical Precision</h3>
@@ -729,7 +729,7 @@ export default function LandingPage() {
               </div>
 
               {/* Sub-card B */}
-              <div className="col-span-1 rounded-[2rem] bg-slate-900 p-5 md:p-6 flex flex-col justify-between border border-slate-800 group hover:bg-[#FA0272] transition-colors duration-500 shadow-lg">
+              <div className="col-span-1 rounded-[2rem] bg-slate-900 p-5 md:p-6 flex flex-col justify-between border border-slate-800 group hover:bg-[#0AA2A2] transition-colors duration-500 shadow-lg">
                 <div className="w-9 h-9 bg-white/10 rounded-full flex items-center justify-center">
                   <ShieldCheck className="w-5 h-5 text-white" />
                 </div>
@@ -755,7 +755,7 @@ export default function LandingPage() {
           {/* Left Column: Text Content */}
           <div className="lg:col-span-5 space-y-8">
             <div className="space-y-4">
-              <span className="inline-flex items-center gap-2 text-xs font-black tracking-[0.25em] text-[#FA0272] uppercase bg-[#FA0272]/10 border border-[#FA0272]/20 rounded-full px-4 py-2">
+              <span className="inline-flex items-center gap-2 text-xs font-black tracking-[0.25em] text-[#0AA2A2] uppercase bg-[#0AA2A2]/10 border border-[#0AA2A2]/20 rounded-full px-4 py-2">
                 <MapPin className="w-3.5 h-3.5" /> Our Geography
               </span>
               <h3 className="text-4xl md:text-6xl font-black leading-[1.05] tracking-tight text-slate-900">
@@ -763,14 +763,14 @@ export default function LandingPage() {
                 <span className="text-transparent bg-clip-text bg-gradient-to-br from-slate-900 to-slate-500 italic font-light">Operating.</span>
               </h3>
               <p className="text-lg text-slate-600 font-light leading-relaxed">
-                Starting our journey from the progressive landscape of <strong>Telangana</strong>, SwitchEats is engineered to scale across India, specifically focusing on empowering Tier-2 and Tier-3 cities.
+                Starting our journey from the progressive landscape of <strong>Telangana</strong>, Appzeto Food is engineered to scale across India, specifically focusing on empowering Tier-2 and Tier-3 cities.
               </p>
             </div>
 
             {/* Features list */}
             <div className="space-y-4">
               <div className="group bg-white/70 backdrop-blur-md border border-slate-200/50 p-6 rounded-2xl hover:shadow-xl hover:shadow-pink-500/5 transition-all duration-300 flex items-start gap-4">
-                <div className="w-12 h-12 rounded-xl bg-[#FA0272]/10 flex items-center justify-center text-[#FA0272] shrink-0">
+                <div className="w-12 h-12 rounded-xl bg-[#0AA2A2]/10 flex items-center justify-center text-[#0AA2A2] shrink-0">
                   <Award className="w-6 h-6" />
                 </div>
                 <div>
@@ -811,7 +811,7 @@ export default function LandingPage() {
 
               {/* Scanner Line Overlay */}
               <motion.div
-                className="absolute left-0 right-0 h-[100px] bg-gradient-to-b from-[#FA0272]/0 via-[#FA0272]/5 to-[#FA0272]/0 pointer-events-none z-0 border-y border-[#FA0272]/5"
+                className="absolute left-0 right-0 h-[100px] bg-gradient-to-b from-[#0AA2A2]/0 via-[#0AA2A2]/5 to-[#0AA2A2]/0 pointer-events-none z-0 border-y border-[#0AA2A2]/5"
                 animate={{ top: ["-100px", "540px"] }}
                 transition={{ repeat: Infinity, duration: 6, ease: "linear" }}
               />
@@ -831,7 +831,7 @@ export default function LandingPage() {
               <div className="relative z-10 flex-1 flex items-center justify-center py-4 overflow-hidden select-none pointer-events-none">
                 <img 
                   src="/india-map-operations.jpg" 
-                  alt="Switcheats Operational Map" 
+                  alt="Appzeto Food Operational Map" 
                   className="w-full h-full object-contain filter brightness-110 contrast-105 saturate-110 transform scale-[1.18]"
                   style={{
                     maskImage: 'radial-gradient(circle at center, black 65%, transparent 100%)',
@@ -841,22 +841,22 @@ export default function LandingPage() {
 
                 {/* Horizontal glowing pointer connector line */}
                 <div 
-                  className="hidden lg:block absolute top-[61.5%] left-[46.8%] w-[10.2%] h-[1.5px] bg-gradient-to-r from-[#FA0272] to-[#FA0272]/40 z-20 pointer-events-none"
+                  className="hidden lg:block absolute top-[61.5%] left-[46.8%] w-[10.2%] h-[1.5px] bg-gradient-to-r from-[#0AA2A2] to-[#0AA2A2]/40 z-20 pointer-events-none"
                   style={{ transform: "translateY(-50%)" }}
                 />
 
                 {/* Animated Pulsing Pin on top of Telangana in the image */}
                 <div className="absolute top-[61.5%] left-[46.8%] -translate-x-1/2 -translate-y-1/2 z-20">
                   {/* Super tight ping beacon */}
-                  <span className="absolute inline-flex h-5 w-5 -top-2.5 -left-2.5 rounded-full bg-[#FA0272]/85 animate-ping" />
+                  <span className="absolute inline-flex h-5 w-5 -top-2.5 -left-2.5 rounded-full bg-[#0AA2A2]/85 animate-ping" />
                   
                   {/* Glowing Core center - sharp, bright, and tiny */}
-                  <span className="relative block rounded-full h-2.5 w-2.5 bg-white shadow-[0_0_8px_#fff,0_0_12px_#FA0272]" />
+                  <span className="relative block rounded-full h-2.5 w-2.5 bg-white shadow-[0_0_8px_#fff,0_0_12px_#0AA2A2]" />
                 </div>
 
                 {/* Floating Active Info Tag over the beacon, centered above it on mobile, shifted right on desktop */}
-                <div className="absolute top-[61.5%] left-[48%] lg:left-[57%] -translate-x-1/2 lg:translate-x-0 -translate-y-[280%] lg:-translate-y-1/2 bg-slate-900/95 border border-[#FA0272]/50 text-[9px] font-black text-white px-3 py-1.5 rounded-lg flex items-center gap-1.5 shadow-2xl shadow-pink-500/20 whitespace-nowrap z-30">
-                  <span className="w-2 h-2 rounded-full bg-[#FA0272] animate-ping" />
+                <div className="absolute top-[61.5%] left-[48%] lg:left-[57%] -translate-x-1/2 lg:translate-x-0 -translate-y-[280%] lg:-translate-y-1/2 bg-slate-900/95 border border-[#0AA2A2]/50 text-[9px] font-black text-white px-3 py-1.5 rounded-lg flex items-center gap-1.5 shadow-2xl shadow-pink-500/20 whitespace-nowrap z-30">
+                  <span className="w-2 h-2 rounded-full bg-[#0AA2A2] animate-ping" />
                   TELANGANA (ACTIVE HUB)
                 </div>
               </div>
@@ -879,7 +879,7 @@ export default function LandingPage() {
 
           <div className="flex-1 space-y-8">
             <div className="space-y-4">
-              <span className="inline-block text-xs font-black tracking-[0.3em] text-[#FA0272] uppercase bg-pink-50 border border-pink-100 rounded-full px-3 py-1">
+              <span className="inline-block text-xs font-black tracking-[0.3em] text-[#0AA2A2] uppercase bg-pink-50 border border-pink-100 rounded-full px-3 py-1">
                 Precision Logistics
               </span>
               <h3 className="text-5xl lg:text-7xl font-black leading-[1.1] tracking-tight text-slate-900">
@@ -915,9 +915,9 @@ export default function LandingPage() {
                   whileInView={{ opacity: 1, x: 0 }}
                   viewport={{ once: true }}
                   transition={{ delay: idx * 0.1, duration: 0.6 }}
-                  className="flex gap-4 p-4 rounded-2xl bg-slate-50/50 border border-slate-200/60 hover:bg-white hover:border-[#FA0272]/20 hover:shadow-lg transition-all duration-300 group cursor-pointer"
+                  className="flex gap-4 p-4 rounded-2xl bg-slate-50/50 border border-slate-200/60 hover:bg-white hover:border-[#0AA2A2]/20 hover:shadow-lg transition-all duration-300 group cursor-pointer"
                 >
-                  <div className="w-10 h-10 rounded-xl bg-pink-50 border border-pink-100 flex items-center justify-center text-[#FA0272] group-hover:bg-[#FA0272] group-hover:text-white transition-all duration-300 shrink-0">
+                  <div className="w-10 h-10 rounded-xl bg-pink-50 border border-pink-100 flex items-center justify-center text-[#0AA2A2] group-hover:bg-[#0AA2A2] group-hover:text-white transition-all duration-300 shrink-0">
                     <feat.icon className="w-5 h-5" />
                   </div>
                   <div>
@@ -933,7 +933,7 @@ export default function LandingPage() {
           <div className="flex-1 w-full h-[380px] sm:h-[500px] relative rounded-[2.5rem] border border-slate-200/80 bg-slate-50/50 backdrop-blur-sm overflow-hidden flex items-center justify-center shadow-xl">
 
             {/* Radar Sweep Animation Effect */}
-            <div className="absolute inset-0 pointer-events-none bg-[radial-gradient(circle_at_50%_50%,rgba(250,2,114,0.025)_0%,transparent_60%)] z-0" />
+            <div className="absolute inset-0 pointer-events-none bg-[radial-gradient(circle_at_50%_50%,rgba(10,162,162,0.025)_0%,transparent_60%)] z-0" />
             <div className="absolute top-[20%] left-[20%] w-[350px] h-[350px] bg-pink-100/30 rounded-full blur-[80px] opacity-40 pointer-events-none" />
 
             {/* Map Grid Dots Background */}
@@ -948,7 +948,7 @@ export default function LandingPage() {
             {/* Glass HUD 2: Rider Stats */}
             <div className="hidden sm:flex absolute sm:bottom-6 sm:left-6 bg-white/90 backdrop-blur-md border border-slate-200/50 sm:p-4 rounded-2xl flex-col gap-1 shadow-md z-20 sm:text-xs sm:w-[220px]">
               <div className="flex items-center gap-1.5 font-bold text-slate-800">
-                <Zap className="w-3.5 h-3.5 text-[#FA0272]" /> <span>Rider Telemetry</span>
+                <Zap className="w-3.5 h-3.5 text-[#0AA2A2]" /> <span>Rider Telemetry</span>
               </div>
               <div className="text-slate-500 text-[10px] font-medium font-mono leading-relaxed pt-1.5 border-t border-slate-100 mt-1">
                 Speed: 42 km/h <br />
@@ -958,7 +958,7 @@ export default function LandingPage() {
             </div>
 
             {/* Floating Location Badges */}
-            <div className="hidden sm:block absolute top-[18%] left-[10%] bg-pink-50/95 backdrop-blur-sm border border-pink-100 px-3 py-1 rounded-xl text-[9px] font-black tracking-widest text-[#FA0272] shadow-sm z-20 animate-pulse">
+            <div className="hidden sm:block absolute top-[18%] left-[10%] bg-pink-50/95 backdrop-blur-sm border border-pink-100 px-3 py-1 rounded-xl text-[9px] font-black tracking-widest text-[#0AA2A2] shadow-sm z-20 animate-pulse">
               KITCHEN PICKUP
             </div>
             <div className="hidden sm:block absolute bottom-[20%] right-[10%] bg-[#0F172A]/90 backdrop-blur-sm px-3 py-1 rounded-xl text-[9px] font-black tracking-widest text-white shadow-sm z-20 animate-pulse">
@@ -971,16 +971,16 @@ export default function LandingPage() {
               <motion.path
                 d="M 50 250 Q 150 250, 200 150 T 350 50"
                 fill="none"
-                stroke="#FA0272"
+                stroke="#0AA2A2"
                 strokeWidth="4"
                 strokeLinecap="round"
                 initial={{ pathLength: 0 }}
                 whileInView={{ pathLength: 1 }}
                 viewport={{ once: false, margin: "-100px" }}
                 transition={{ duration: 2.5, ease: "easeInOut", repeat: Infinity, repeatType: "loop", repeatDelay: 1 }}
-                style={{ filter: "drop-shadow(0px 0px 8px rgba(250,2,114,0.5))" }}
+                style={{ filter: "drop-shadow(0px 0px 8px rgba(10,162,162,0.5))" }}
               />
-              <circle cx="50" cy="250" r="8" fill="#FA0272" className="shadow-[0_0_10px_#FA0272]" />
+              <circle cx="50" cy="250" r="8" fill="#0AA2A2" className="shadow-[0_0_10px_#0AA2A2]" />
               <circle cx="350" cy="50" r="8" fill="#0F172A" />
             </svg>
           </div>
@@ -994,7 +994,7 @@ export default function LandingPage() {
           <div className="grid lg:grid-cols-5 gap-16 mb-24 relative z-10">
             <div className="lg:col-span-2">
               <h2 className="text-5xl font-black tracking-tighter text-slate-950 mb-6">
-                {APP_CONFIG?.NAME || "BRAND"}<span className="text-[#FA0272]">.</span>
+                {APP_CONFIG?.NAME || "Appzeto Food"}<span className="text-[#0AA2A2]">.</span>
               </h2>
               <p className="text-slate-500 text-lg font-light leading-relaxed max-w-sm mb-8">
                 Elevating the dining experience. Premium food delivery for those who expect more.
@@ -1011,7 +1011,7 @@ export default function LandingPage() {
                     href={url} 
                     target="_blank" 
                     rel="noopener noreferrer"
-                    className="w-11 h-11 rounded-full border border-slate-200 flex items-center justify-center hover:bg-[#FA0272] hover:border-[#FA0272] hover:text-white cursor-pointer transition-all duration-300 text-slate-700 bg-white shadow-sm"
+                    className="w-11 h-11 rounded-full border border-slate-200 flex items-center justify-center hover:bg-[#0AA2A2] hover:border-[#0AA2A2] hover:text-white cursor-pointer transition-all duration-300 text-slate-700 bg-white shadow-sm"
                   >
                     <Icon className="w-4.5 h-4.5" />
                   </a>
@@ -1025,7 +1025,7 @@ export default function LandingPage() {
                 href="https://switcheats.com/food/user/profile/privacy" 
                 target="_blank" 
                 rel="noopener noreferrer" 
-                className="hover:text-[#FA0272] transition-colors"
+                className="hover:text-[#0AA2A2] transition-colors"
               >
                 Privacy Policy
               </a>
@@ -1033,7 +1033,7 @@ export default function LandingPage() {
                 href="https://switcheats.com/food/user/profile/terms" 
                 target="_blank" 
                 rel="noopener noreferrer" 
-                className="hover:text-[#FA0272] transition-colors"
+                className="hover:text-[#0AA2A2] transition-colors"
               >
                 Terms of Service
               </a>
@@ -1045,7 +1045,7 @@ export default function LandingPage() {
                 href="https://switcheats.com/food/user/profile/about" 
                 target="_blank" 
                 rel="noopener noreferrer" 
-                className="hover:text-[#FA0272] transition-colors"
+                className="hover:text-[#0AA2A2] transition-colors"
               >
                 About Us
               </a>
@@ -1053,7 +1053,7 @@ export default function LandingPage() {
                 href="https://switcheats.com/food/user/profile/help-content" 
                 target="_blank" 
                 rel="noopener noreferrer" 
-                className="hover:text-[#FA0272] transition-colors"
+                className="hover:text-[#0AA2A2] transition-colors"
               >
                 Support
               </a>
@@ -1061,14 +1061,14 @@ export default function LandingPage() {
 
             <div className="flex flex-col gap-5 text-sm font-medium">
               <h4 className="text-slate-900 font-bold tracking-widest text-xs uppercase mb-1">Contact</h4>
-              <a href={`mailto:${supportContact.email}`} className="hover:text-[#FA0272] transition-colors">{supportContact.email}</a>
-              <a href={`tel:${supportContact.mobile}`} className="hover:text-[#FA0272] transition-colors">{supportContact.mobile}</a>
+              <a href={`mailto:${supportContact.email}`} className="hover:text-[#0AA2A2] transition-colors">{supportContact.email}</a>
+              <a href={`tel:${supportContact.mobile}`} className="hover:text-[#0AA2A2] transition-colors">{supportContact.mobile}</a>
               <p className="text-slate-400 text-xs mt-3 leading-relaxed">Available 24/7 for premium members.</p>
             </div>
           </div>
 
           <div className="border-t border-slate-200/60 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 relative z-10 text-xs font-semibold">
-            <p className="text-slate-400">© 2026 {APP_CONFIG?.NAME || 'Brand'} Technologies Inc. All rights reserved.</p>
+            <p className="text-slate-400">© 2026 {APP_CONFIG?.NAME || "Appzeto Food"} Technologies Inc. All rights reserved.</p>
             <div className="flex gap-6">
               <p className="text-slate-400 hover:text-slate-600 cursor-pointer transition-colors">System Status: <span className="text-emerald-500">100% Operational</span></p>
             </div>
@@ -1085,7 +1085,7 @@ export default function LandingPage() {
             exit={{ x: "100%" }}
             transition={{ type: "spring", damping: 28, stiffness: 220 }}
             data-lenis-prevent
-            className="fixed inset-0 z-[100] w-screen h-screen bg-[#FCFBFA] overflow-y-auto flex flex-col selection:bg-[#FA0272] selection:text-white"
+            className="fixed inset-0 z-[100] w-screen h-screen bg-[#FCFBFA] overflow-y-auto flex flex-col selection:bg-[#0AA2A2] selection:text-white"
           >
             {/* Ambient Background Lights */}
             <div className="absolute top-0 right-0 w-[50vw] h-[50vw] bg-pink-500/10 rounded-full blur-[140px] pointer-events-none z-0" />
@@ -1093,13 +1093,12 @@ export default function LandingPage() {
 
             {/* Sticky Header */}
             <header className="sticky top-0 w-full z-50 px-6 py-6 md:px-12 lg:px-20 flex items-center justify-between bg-[#FCFBFA]/80 backdrop-blur-md border-b border-slate-200/40 shrink-0">
-              <div className="text-2xl font-black text-slate-900 tracking-tighter">
-                {APP_CONFIG?.NAME || "SwitchEats"}
-                <span className="text-[#FA0272]">.</span>
+              <div>
+                <img src={appzetoLogo} alt={APP_CONFIG?.NAME || "Appzeto Food"} className="h-10 md:h-12 w-auto" />
               </div>
               <button
                 onClick={() => setIsAboutOpen(false)}
-                className="group flex items-center gap-2 bg-slate-900 text-white px-5 py-2.5 rounded-full text-xs font-bold hover:bg-[#FA0272] transition-all duration-300 shadow-md hover:shadow-lg shadow-slate-900/10 cursor-pointer"
+                className="group flex items-center gap-2 bg-slate-900 text-white px-5 py-2.5 rounded-full text-xs font-bold hover:bg-[#0AA2A2] transition-all duration-300 shadow-md hover:shadow-lg shadow-slate-900/10 cursor-pointer"
               >
                 <ArrowLeft className="w-3.5 h-3.5 group-hover:-translate-x-0.5 transition-transform" />
                 Back to Home
@@ -1111,7 +1110,7 @@ export default function LandingPage() {
 
               {/* Cinematic Page Title */}
               <div className="max-w-3xl space-y-6">
-                <span className="inline-flex items-center gap-2 text-[#FA0272] font-bold tracking-widest uppercase text-xs bg-[#FA0272]/10 px-4 py-2 rounded-full">
+                <span className="inline-flex items-center gap-2 text-[#0AA2A2] font-bold tracking-widest uppercase text-xs bg-[#0AA2A2]/10 px-4 py-2 rounded-full">
                   <Sparkles className="w-4 h-4" /> The Movement
                 </span>
                 <h1 className="text-5xl md:text-7xl font-black leading-[1.05] tracking-tight text-slate-900">
@@ -1119,18 +1118,18 @@ export default function LandingPage() {
                   <span className="text-transparent bg-clip-text bg-gradient-to-br from-slate-900 to-slate-500 italic font-light">in the Food Ecosystem.</span>
                 </h1>
                 <p className="text-xl text-slate-600 font-light leading-relaxed">
-                  SwitchEats is built with a mission to create a sustainable, transparent, and balanced environment for both food merchants and consumers across India.
+                  Appzeto Food is built with a mission to create a sustainable, transparent, and balanced environment for both food merchants and consumers across India.
                 </p>
               </div>
 
               {/* Central Blockquote Quote Banner */}
               <div className="bg-slate-900 text-white rounded-[2.5rem] p-8 md:p-14 relative overflow-hidden shadow-2xl shrink-0">
-                <div className="absolute top-[-50%] right-[-10%] w-[350px] h-[350px] bg-[#FA0272]/20 rounded-full blur-[90px] pointer-events-none" />
+                <div className="absolute top-[-50%] right-[-10%] w-[350px] h-[350px] bg-[#0AA2A2]/20 rounded-full blur-[90px] pointer-events-none" />
                 <div className="relative z-10 space-y-6">
                   <p className="text-2xl md:text-3xl lg:text-4xl font-light leading-relaxed italic text-slate-100 max-w-4xl">
-                    "SwitchEats isn’t just a food delivery app—it’s a movement towards fair business, trust, and transparency."
+                    "Appzeto Food isn’t just a food delivery app—it’s a movement towards fair business, trust, and transparency."
                   </p>
-                  <div className="w-16 h-1 bg-[#FA0272] rounded-full" />
+                  <div className="w-16 h-1 bg-[#0AA2A2] rounded-full" />
                   <p className="text-xs uppercase tracking-widest font-bold text-slate-400">Our Core Philosophy</p>
                 </div>
               </div>
@@ -1141,7 +1140,7 @@ export default function LandingPage() {
                 {/* Story Card 1: 0% Commission */}
                 <div className="group bg-white border border-slate-200/60 rounded-[2rem] p-8 lg:p-10 hover:shadow-2xl hover:shadow-pink-500/5 hover:-translate-y-1 transition-all duration-500 flex flex-col justify-between">
                   <div>
-                    <div className="w-14 h-14 rounded-2xl bg-[#FA0272]/10 flex items-center justify-center text-[#FA0272] mb-6 group-hover:scale-110 transition-transform">
+                    <div className="w-14 h-14 rounded-2xl bg-[#0AA2A2]/10 flex items-center justify-center text-[#0AA2A2] mb-6 group-hover:scale-110 transition-transform">
                       <Percent className="w-7 h-7" />
                     </div>
                     <h3 className="text-2xl font-black text-slate-900 mb-3 tracking-tight">Lifetime 0% Commission</h3>
@@ -1150,7 +1149,7 @@ export default function LandingPage() {
                     </p>
                   </div>
                   <div className="mt-8 pt-6 border-t border-slate-100 flex items-center gap-3">
-                    <Zap className="w-4 h-4 text-[#FA0272]" />
+                    <Zap className="w-4 h-4 text-[#0AA2A2]" />
                     <span className="text-xs font-bold text-slate-400 uppercase tracking-wider">No Hidden Partner Fees</span>
                   </div>
                 </div>
@@ -1163,7 +1162,7 @@ export default function LandingPage() {
                     </div>
                     <h3 className="text-2xl font-black text-slate-900 mb-3 tracking-tight">Trust & Transparent Pricing</h3>
                     <p className="text-slate-600 font-light leading-relaxed">
-                      By offering transparent pricing, SwitchEats ensures customers pay genuine prices without hidden markups. We are building long-term relationships of trust with both restaurants and consumers.
+                      By offering transparent pricing, Appzeto Food ensures customers pay genuine prices without hidden markups. We are building long-term relationships of trust with both restaurants and consumers.
                     </p>
                   </div>
                   <div className="mt-8 pt-6 border-t border-slate-100 flex items-center gap-3">
@@ -1180,7 +1179,7 @@ export default function LandingPage() {
                     </div>
                     <h3 className="text-2xl font-black text-slate-900 mb-3 tracking-tight">Telangana to Tier 2 & 3 Cities</h3>
                     <p className="text-slate-600 font-light leading-relaxed">
-                      SwitchEats is starting its journey from Telangana, with a strategic focus on expanding across Tier 2 and Tier 3 cities in India. We aim to empower local businesses in these growing regions and integrate them into the digital market.
+                      Appzeto Food is starting its journey from Telangana, with a strategic focus on expanding across Tier 2 and Tier 3 cities in India. We aim to empower local businesses in these growing regions and integrate them into the digital market.
                     </p>
                   </div>
                   <div className="mt-8 pt-6 border-t border-slate-100 flex items-center gap-3">
@@ -1197,7 +1196,7 @@ export default function LandingPage() {
                     </div>
                     <h3 className="text-2xl font-black text-slate-900 mb-3 tracking-tight">Founded by Visionaries</h3>
                     <p className="text-slate-600 font-light leading-relaxed">
-                      SwitchEats was founded by two passionate 23-year-old entrepreneurs driven by a vision to revolutionize the food delivery industry and create a more balanced, fair, and growth-oriented platform for all stakeholders.
+                      Appzeto Food was founded by two passionate 23-year-old entrepreneurs driven by a vision to revolutionize the food delivery industry and create a more balanced, fair, and growth-oriented platform for all stakeholders.
                     </p>
                   </div>
                   <div className="mt-8 pt-6 border-t border-slate-100 flex items-center gap-3">
@@ -1212,12 +1211,12 @@ export default function LandingPage() {
               <div className="text-center py-12 md:py-20 border-t border-slate-200/60 flex flex-col items-center gap-6 shrink-0">
                 <h3 className="text-3xl md:text-4xl font-black text-slate-900">Be Part of the Movement</h3>
                 <p className="text-slate-500 max-w-lg font-light">
-                  Support your local neighborhood restaurants. Join SwitchEats today as a customer or partner and help us create a fair ecosystem.
+                  Support your local neighborhood restaurants. Join Appzeto Food today as a customer or partner and help us create a fair ecosystem.
                 </p>
                 <div className="flex gap-4 mt-2">
                   <button
                     onClick={() => setIsAboutOpen(false)}
-                    className="bg-slate-900 text-white hover:bg-[#FA0272] px-8 py-4 rounded-full font-bold text-sm transition-all duration-300 shadow-md shadow-slate-900/10 cursor-pointer"
+                    className="bg-slate-900 text-white hover:bg-[#0AA2A2] px-8 py-4 rounded-full font-bold text-sm transition-all duration-300 shadow-md shadow-slate-900/10 cursor-pointer"
                   >
                     Return to Homepage
                   </button>
@@ -1228,7 +1227,7 @@ export default function LandingPage() {
 
             {/* Simple Footer */}
             <footer className="bg-slate-50 border-t border-slate-200/50 py-8 text-center text-xs text-slate-400 font-medium shrink-0">
-              <p>© 2026 {APP_CONFIG?.NAME || "SwitchEats"} Technologies Inc. All rights reserved.</p>
+              <p>© 2026 {APP_CONFIG?.NAME || "Appzeto Food"} Technologies Inc. All rights reserved.</p>
             </footer>
           </motion.div>
         )}
@@ -1240,22 +1239,21 @@ export default function LandingPage() {
             exit={{ x: "100%" }}
             transition={{ type: "spring", damping: 28, stiffness: 220 }}
             data-lenis-prevent
-            className="fixed inset-0 z-[100] w-screen h-screen bg-[#FAF7F2] overflow-y-auto flex flex-col selection:bg-[#FA0272] selection:text-white"
+            className="fixed inset-0 z-[100] w-screen h-screen bg-[#FAF7F2] overflow-y-auto flex flex-col selection:bg-[#0AA2A2] selection:text-white"
           >
             {/* Ambient Background Lights - Signature Pink and Warm Amber */}
-            <div className="absolute top-0 right-0 w-[50vw] h-[50vw] bg-[#FA0272]/5 rounded-full blur-[140px] pointer-events-none z-0" />
+            <div className="absolute top-0 right-0 w-[50vw] h-[50vw] bg-[#0AA2A2]/5 rounded-full blur-[140px] pointer-events-none z-0" />
             <div className="absolute bottom-0 left-0 w-[40vw] h-[40vw] bg-orange-400/5 rounded-full blur-[120px] pointer-events-none z-0" />
 
             {/* Sticky Header */}
             <header className="sticky top-0 w-full z-50 px-4 py-4 md:px-12 lg:px-20 flex items-center justify-between bg-[#FAF7F2]/90 backdrop-blur-md border-b border-slate-200/40 shrink-0">
-              <div className="text-xl md:text-2xl font-black text-slate-900 tracking-tighter">
-                {APP_CONFIG?.NAME || "SwitchEats"}
-                <span className="text-[#FA0272]">.</span>
+              <div>
+                <img src={appzetoLogo} alt={APP_CONFIG?.NAME || "Appzeto Food"} className="h-9 md:h-12 w-auto" />
               </div>
               <div className="flex items-center gap-2 sm:gap-3">
                 <button
                   onClick={() => document.getElementById("partner-lead-form")?.scrollIntoView({ behavior: "smooth" })}
-                  className="group flex items-center gap-1.5 sm:gap-2 bg-[#FA0272]/10 hover:bg-[#FA0272] text-[#FA0272] hover:text-white px-3.5 sm:px-5 py-2 sm:py-2.5 rounded-full text-xs font-bold transition-all duration-300 border border-[#FA0272]/20 cursor-pointer shadow-sm"
+                  className="group flex items-center gap-1.5 sm:gap-2 bg-[#0AA2A2]/10 hover:bg-[#0AA2A2] text-[#0AA2A2] hover:text-white px-3.5 sm:px-5 py-2 sm:py-2.5 rounded-full text-xs font-bold transition-all duration-300 border border-[#0AA2A2]/20 cursor-pointer shadow-sm"
                 >
                   <Sparkles className="w-3.5 h-3.5" />
                   <span className="hidden sm:inline">Become a Partner</span>
@@ -1263,7 +1261,7 @@ export default function LandingPage() {
                 </button>
                 <button
                   onClick={() => setIsRestaurantOpen(false)}
-                  className="group flex items-center gap-1.5 sm:gap-2 bg-slate-900 text-white px-3.5 sm:px-5 py-2 sm:py-2.5 rounded-full text-xs font-bold hover:bg-[#FA0272] transition-all duration-300 shadow-md hover:shadow-lg cursor-pointer"
+                  className="group flex items-center gap-1.5 sm:gap-2 bg-slate-900 text-white px-3.5 sm:px-5 py-2 sm:py-2.5 rounded-full text-xs font-bold hover:bg-[#0AA2A2] transition-all duration-300 shadow-md hover:shadow-lg cursor-pointer"
                 >
                   <ArrowLeft className="w-3.5 h-3.5 group-hover:-translate-x-0.5 transition-transform" />
                   <span className="hidden sm:inline">Back to Home</span>
@@ -1277,24 +1275,24 @@ export default function LandingPage() {
 
               {/* Cinematic Page Title - Centered Elegant Culinary Accent */}
               <div className="max-w-4xl space-y-6 text-center mx-auto mb-4">
-                <span className="inline-flex items-center gap-2 text-[#FA0272] font-black tracking-widest uppercase text-xs bg-[#FA0272]/10 border border-[#FA0272]/20 px-4 py-2 rounded-full">
-                  <Store className="w-4 h-4 text-[#FA0272]" /> Restaurant Empowerment Initiative
+                <span className="inline-flex items-center gap-2 text-[#0AA2A2] font-black tracking-widest uppercase text-xs bg-[#0AA2A2]/10 border border-[#0AA2A2]/20 px-4 py-2 rounded-full">
+                  <Store className="w-4 h-4 text-[#0AA2A2]" /> Restaurant Empowerment Initiative
                 </span>
                 <h1 className="text-5xl md:text-7xl font-black leading-[1.05] tracking-tight text-slate-900">
                   Earn Commission-Free. <br />
-                  <span className="text-transparent bg-clip-text bg-gradient-to-br from-[#FA0272] to-[#E02477] font-extrabold italic font-light">Reclaim 100% of Your Revenue.</span>
+                  <span className="text-transparent bg-clip-text bg-gradient-to-br from-[#0AA2A2] to-[#E02477] font-extrabold italic font-light">Reclaim 100% of Your Revenue.</span>
                 </h1>
                 <p className="text-xl text-slate-700 font-light leading-relaxed max-w-3xl mx-auto">
-                  Say goodbye to standard 25%-30% commissions that wipe out restaurant profit margins. With SwitchEats, you gain access to a powerful digital ordering system on a <strong>lifetime 0% commission model</strong>.
+                  Say goodbye to standard 25%-30% commissions that wipe out restaurant profit margins. With Appzeto Food, you gain access to a powerful digital ordering system on a <strong>lifetime 0% commission model</strong>.
                 </p>
               </div>
 
               {/* Download CTA Block - Customized as a POS Tablet Terminal Layout */}
               <div className="bg-slate-900 text-white rounded-[2.5rem] p-8 md:p-14 relative overflow-hidden shadow-2xl shrink-0 flex flex-col lg:flex-row items-center gap-12 border border-slate-800">
-                <div className="absolute top-[-50%] right-[-10%] w-[350px] h-[350px] bg-[#FA0272]/10 rounded-full blur-[90px] pointer-events-none" />
+                <div className="absolute top-[-50%] right-[-10%] w-[350px] h-[350px] bg-[#0AA2A2]/10 rounded-full blur-[90px] pointer-events-none" />
 
                 <div className="flex-1 space-y-6 relative z-10">
-                  <div className="inline-block text-[10px] uppercase tracking-widest font-black text-pink-500 bg-[#FA0272]/10 border border-[#FA0272]/20 px-3 py-1.5 rounded-full">
+                  <div className="inline-block text-[10px] uppercase tracking-widest font-black text-pink-500 bg-[#0AA2A2]/10 border border-[#0AA2A2]/20 px-3 py-1.5 rounded-full">
                     Active Operations: Telangana Region
                   </div>
                   <h2 className="text-3xl md:text-4xl font-black leading-tight tracking-tight">Setup Your Live Digital Kitchen</h2>
@@ -1307,7 +1305,7 @@ export default function LandingPage() {
                       href="https://apps.apple.com/in/app/switcheats-partner/id6766466794"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="flex items-center justify-center gap-3 bg-white text-slate-950 hover:bg-[#FA0272] hover:text-white px-8 py-4 rounded-2xl font-bold transition-all duration-300 text-sm shadow-md cursor-pointer text-center"
+                      className="flex items-center justify-center gap-3 bg-white text-slate-950 hover:bg-[#0AA2A2] hover:text-white px-8 py-4 rounded-2xl font-bold transition-all duration-300 text-sm shadow-md cursor-pointer text-center"
                     >
                       <Apple className="w-5 h-5" /> iOS App Store
                     </a>
@@ -1315,7 +1313,7 @@ export default function LandingPage() {
                       href="https://play.google.com/store/apps/details?id=com.switcheats.restaurant1"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="flex items-center justify-center gap-3 bg-slate-800 border border-slate-700 text-white hover:bg-[#FA0272] hover:border-[#FA0272] px-8 py-4 rounded-2xl font-bold transition-all duration-300 text-sm shadow-md cursor-pointer text-center"
+                      className="flex items-center justify-center gap-3 bg-slate-800 border border-slate-700 text-white hover:bg-[#0AA2A2] hover:border-[#0AA2A2] px-8 py-4 rounded-2xl font-bold transition-all duration-300 text-sm shadow-md cursor-pointer text-center"
                     >
                       <Play className="w-5 h-5" /> Android Play Store
                     </a>
@@ -1331,28 +1329,28 @@ export default function LandingPage() {
                     {/* POS Header */}
                     <div className="flex items-center justify-between border-b border-slate-800 pb-2 shrink-0 mt-1">
                       <div className="flex items-center gap-2">
-                        <Store className="w-4 h-4 text-[#FA0272]" />
+                        <Store className="w-4 h-4 text-[#0AA2A2]" />
                         <span className="text-[10px] text-white font-bold tracking-wider uppercase">Live POS Terminal</span>
                       </div>
-                      <span className="text-[8px] bg-pink-500/10 text-[#FA0272] px-2 py-0.5 rounded-full font-bold uppercase">Online</span>
+                      <span className="text-[8px] bg-pink-500/10 text-[#0AA2A2] px-2 py-0.5 rounded-full font-bold uppercase">Online</span>
                     </div>
 
                     {/* Middle: Comparison metric */}
                     <div className="grid grid-cols-2 gap-3 py-2 flex-1 items-center">
                       <div className="bg-slate-950 border border-slate-800 rounded-lg p-2.5 text-center">
-                        <div className="text-[8px] text-slate-500 font-bold uppercase tracking-wider">With SwitchEats</div>
-                        <div className="text-sm font-black text-[#FA0272] mt-0.5">₹18,450.00</div>
+                        <div className="text-[8px] text-slate-500 font-bold uppercase tracking-wider">With Appzeto Food</div>
+                        <div className="text-sm font-black text-[#0AA2A2] mt-0.5">₹18,450.00</div>
                         <div className="text-[7px] text-slate-400 mt-0.5">0% Commission Paid</div>
                       </div>
                       <div className="bg-slate-950 border border-slate-800 rounded-lg p-2.5 text-center relative opacity-80">
                         <div className="text-[8px] text-slate-500 font-bold uppercase tracking-wider">Traditional Apps</div>
                         <div className="text-sm font-black text-slate-400 mt-0.5 line-through">₹12,915.00</div>
-                        <div className="text-[7px] text-[#FA0272] mt-0.5 font-bold">30% Aggregator Cut</div>
+                        <div className="text-[7px] text-[#0AA2A2] mt-0.5 font-bold">30% Aggregator Cut</div>
                       </div>
                     </div>
 
                     {/* POS Footer bar */}
-                    <div className="bg-[#FA0272] text-white text-[9px] font-black text-center py-2 rounded-lg uppercase tracking-widest shrink-0">
+                    <div className="bg-[#0AA2A2] text-white text-[9px] font-black text-center py-2 rounded-lg uppercase tracking-widest shrink-0">
                       Saving ₹5,535.00 Today
                     </div>
                   </div>
@@ -1363,9 +1361,9 @@ export default function LandingPage() {
               <div className="grid md:grid-cols-2 gap-8 lg:gap-12 shrink-0">
 
                 {/* Benefit 1 */}
-                <div className="group bg-white/80 border border-slate-200/40 rounded-[2rem] p-8 lg:p-10 hover:shadow-2xl hover:shadow-[#FA0272]/5 hover:-translate-y-1 transition-all duration-500 flex flex-col justify-between shadow-sm">
+                <div className="group bg-white/80 border border-slate-200/40 rounded-[2rem] p-8 lg:p-10 hover:shadow-2xl hover:shadow-[#0AA2A2]/5 hover:-translate-y-1 transition-all duration-500 flex flex-col justify-between shadow-sm">
                   <div>
-                    <div className="w-14 h-14 rounded-2xl bg-pink-50 border border-pink-100 flex items-center justify-center text-[#FA0272] mb-6 group-hover:scale-110 transition-transform">
+                    <div className="w-14 h-14 rounded-2xl bg-pink-50 border border-pink-100 flex items-center justify-center text-[#0AA2A2] mb-6 group-hover:scale-110 transition-transform">
                       <Percent className="w-7 h-7" />
                     </div>
                     <h3 className="text-2xl font-black text-slate-900 mb-3 tracking-tight">Lifetime 0% Commission</h3>
@@ -1374,32 +1372,32 @@ export default function LandingPage() {
                     </p>
                   </div>
                   <div className="mt-8 pt-6 border-t border-slate-200/50 flex items-center gap-3">
-                    <Zap className="w-4 h-4 text-[#FA0272]" />
+                    <Zap className="w-4 h-4 text-[#0AA2A2]" />
                     <span className="text-xs font-bold text-slate-400 uppercase tracking-wider">Empowering Culinary Businesses</span>
                   </div>
                 </div>
 
                 {/* Benefit 2 */}
-                <div className="group bg-white/80 border border-slate-200/40 rounded-[2rem] p-8 lg:p-10 hover:shadow-2xl hover:shadow-[#FA0272]/5 hover:-translate-y-1 transition-all duration-500 flex flex-col justify-between shadow-sm">
+                <div className="group bg-white/80 border border-slate-200/40 rounded-[2rem] p-8 lg:p-10 hover:shadow-2xl hover:shadow-[#0AA2A2]/5 hover:-translate-y-1 transition-all duration-500 flex flex-col justify-between shadow-sm">
                   <div>
-                    <div className="w-14 h-14 rounded-2xl bg-pink-50 border border-pink-100 flex items-center justify-center text-[#FA0272] mb-6 group-hover:scale-110 transition-transform">
+                    <div className="w-14 h-14 rounded-2xl bg-pink-50 border border-pink-100 flex items-center justify-center text-[#0AA2A2] mb-6 group-hover:scale-110 transition-transform">
                       <Clock className="w-7 h-7" />
                     </div>
                     <h3 className="text-2xl font-black text-slate-900 mb-3 tracking-tight">Instant Daily Settlements</h3>
                     <p className="text-slate-600 font-light leading-relaxed">
-                      Say goodbye to frustrating weekly payout cycles that lock up your operating capital. SwitchEats processes bank settlements daily, keeping your cash flow running smoothly.
+                      Say goodbye to frustrating weekly payout cycles that lock up your operating capital. Appzeto Food processes bank settlements daily, keeping your cash flow running smoothly.
                     </p>
                   </div>
                   <div className="mt-8 pt-6 border-t border-slate-200/50 flex items-center gap-3">
-                    <ShieldCheck className="w-4 h-4 text-[#FA0272]" />
+                    <ShieldCheck className="w-4 h-4 text-[#0AA2A2]" />
                     <span className="text-xs font-bold text-slate-400 uppercase tracking-wider">Fast Cash Flow Cycle</span>
                   </div>
                 </div>
 
                 {/* Benefit 3 */}
-                <div className="group bg-white/80 border border-slate-200/40 rounded-[2rem] p-8 lg:p-10 hover:shadow-2xl hover:shadow-[#FA0272]/5 hover:-translate-y-1 transition-all duration-500 flex flex-col justify-between shadow-sm">
+                <div className="group bg-white/80 border border-slate-200/40 rounded-[2rem] p-8 lg:p-10 hover:shadow-2xl hover:shadow-[#0AA2A2]/5 hover:-translate-y-1 transition-all duration-500 flex flex-col justify-between shadow-sm">
                   <div>
-                    <div className="w-14 h-14 rounded-2xl bg-pink-50 border border-pink-100 flex items-center justify-center text-[#FA0272] mb-6 group-hover:scale-110 transition-transform">
+                    <div className="w-14 h-14 rounded-2xl bg-pink-50 border border-pink-100 flex items-center justify-center text-[#0AA2A2] mb-6 group-hover:scale-110 transition-transform">
                       <Sparkles className="w-7 h-7" />
                     </div>
                     <h3 className="text-2xl font-black text-slate-900 mb-3 tracking-tight">Live Menu & Pricing Control</h3>
@@ -1408,15 +1406,15 @@ export default function LandingPage() {
                     </p>
                   </div>
                   <div className="mt-8 pt-6 border-t border-slate-200/50 flex items-center gap-3">
-                    <Map className="w-4 h-4 text-[#FA0272]" />
+                    <Map className="w-4 h-4 text-[#0AA2A2]" />
                     <span className="text-xs font-bold text-slate-400 uppercase tracking-wider">Zero Lag Adjustments</span>
                   </div>
                 </div>
 
                 {/* Benefit 4 */}
-                <div className="group bg-white/80 border border-slate-200/40 rounded-[2rem] p-8 lg:p-10 hover:shadow-2xl hover:shadow-[#FA0272]/5 hover:-translate-y-1 transition-all duration-500 flex flex-col justify-between shadow-sm">
+                <div className="group bg-white/80 border border-slate-200/40 rounded-[2rem] p-8 lg:p-10 hover:shadow-2xl hover:shadow-[#0AA2A2]/5 hover:-translate-y-1 transition-all duration-500 flex flex-col justify-between shadow-sm">
                   <div>
-                    <div className="w-14 h-14 rounded-2xl bg-pink-50 border border-pink-100 flex items-center justify-center text-[#FA0272] mb-6 group-hover:scale-110 transition-transform">
+                    <div className="w-14 h-14 rounded-2xl bg-pink-50 border border-pink-100 flex items-center justify-center text-[#0AA2A2] mb-6 group-hover:scale-110 transition-transform">
                       <TrendingUp className="w-7 h-7" />
                     </div>
                     <h3 className="text-2xl font-black text-slate-900 mb-3 tracking-tight">Deep Customer Analytics</h3>
@@ -1425,7 +1423,7 @@ export default function LandingPage() {
                     </p>
                   </div>
                   <div className="mt-8 pt-6 border-t border-slate-200/50 flex items-center gap-3">
-                    <Users className="w-4 h-4 text-[#FA0272]" />
+                    <Users className="w-4 h-4 text-[#0AA2A2]" />
                     <span className="text-xs font-bold text-slate-400 uppercase tracking-wider">Data-Driven Growth</span>
                   </div>
                 </div>
@@ -1437,7 +1435,7 @@ export default function LandingPage() {
                 <div className="text-center mb-10">
                   <h3 className="text-3xl md:text-4xl font-black text-slate-900 tracking-tight">Become a Restaurant Partner</h3>
                   <p className="text-slate-600 max-w-lg font-light text-sm md:text-base mx-auto mt-3">
-                    Fill out the form below to register your interest, and our onboarding team will contact you to set up your restaurant on SwitchEats.
+                    Fill out the form below to register your interest, and our onboarding team will contact you to set up your restaurant on Appzeto Food.
                   </p>
                 </div>
 
@@ -1445,18 +1443,18 @@ export default function LandingPage() {
                   <motion.div 
                     initial={{ opacity: 0, scale: 0.95 }}
                     animate={{ opacity: 1, scale: 1 }}
-                    className="bg-[#FA0272]/5 border border-[#FA0272]/20 rounded-3xl p-8 text-center space-y-4"
+                    className="bg-[#0AA2A2]/5 border border-[#0AA2A2]/20 rounded-3xl p-8 text-center space-y-4"
                   >
-                    <div className="w-16 h-16 bg-[#FA0272]/10 rounded-full flex items-center justify-center mx-auto text-[#FA0272]">
+                    <div className="w-16 h-16 bg-[#0AA2A2]/10 rounded-full flex items-center justify-center mx-auto text-[#0AA2A2]">
                       <Sparkles className="w-8 h-8" />
                     </div>
                     <h4 className="text-xl font-bold text-slate-900">Application Submitted Successfully!</h4>
                     <p className="text-sm text-slate-600 max-w-md mx-auto">
-                      Thank you for choosing SwitchEats. Our onboarding representative will get in touch with you shortly to finalize your registration.
+                      Thank you for choosing Appzeto Food. Our onboarding representative will get in touch with you shortly to finalize your registration.
                     </p>
                     <button
                       onClick={() => setLeadSuccess(false)}
-                      className="px-6 py-2.5 text-xs font-bold text-[#FA0272] bg-[#FA0272]/10 hover:bg-[#FA0272]/20 transition-all rounded-full"
+                      className="px-6 py-2.5 text-xs font-bold text-[#0AA2A2] bg-[#0AA2A2]/10 hover:bg-[#0AA2A2]/20 transition-all rounded-full"
                     >
                       Submit Another Inquiry
                     </button>
@@ -1472,7 +1470,7 @@ export default function LandingPage() {
                           placeholder="Ex: John Doe"
                           value={leadForm.ownerName}
                           onChange={(e) => setLeadForm({ ...leadForm, ownerName: e.target.value })}
-                          className="w-full px-5 py-3.5 text-sm rounded-2xl border border-slate-200 bg-slate-50/50 focus:outline-none focus:ring-2 focus:ring-[#FA0272]/20 focus:border-[#FA0272] transition-all text-slate-800"
+                          className="w-full px-5 py-3.5 text-sm rounded-2xl border border-slate-200 bg-slate-50/50 focus:outline-none focus:ring-2 focus:ring-[#0AA2A2]/20 focus:border-[#0AA2A2] transition-all text-slate-800"
                         />
                       </div>
                       <div className="space-y-2">
@@ -1483,7 +1481,7 @@ export default function LandingPage() {
                           placeholder="Ex: The Culinary Hub"
                           value={leadForm.restaurantName}
                           onChange={(e) => setLeadForm({ ...leadForm, restaurantName: e.target.value })}
-                          className="w-full px-5 py-3.5 text-sm rounded-2xl border border-slate-200 bg-slate-50/50 focus:outline-none focus:ring-2 focus:ring-[#FA0272]/20 focus:border-[#FA0272] transition-all text-slate-800"
+                          className="w-full px-5 py-3.5 text-sm rounded-2xl border border-slate-200 bg-slate-50/50 focus:outline-none focus:ring-2 focus:ring-[#0AA2A2]/20 focus:border-[#0AA2A2] transition-all text-slate-800"
                         />
                       </div>
                     </div>
@@ -1497,7 +1495,7 @@ export default function LandingPage() {
                           placeholder="Ex: +91 98765 43210"
                           value={leadForm.mobileNumber}
                           onChange={(e) => setLeadForm({ ...leadForm, mobileNumber: e.target.value })}
-                          className="w-full px-5 py-3.5 text-sm rounded-2xl border border-slate-200 bg-slate-50/50 focus:outline-none focus:ring-2 focus:ring-[#FA0272]/20 focus:border-[#FA0272] transition-all text-slate-800"
+                          className="w-full px-5 py-3.5 text-sm rounded-2xl border border-slate-200 bg-slate-50/50 focus:outline-none focus:ring-2 focus:ring-[#0AA2A2]/20 focus:border-[#0AA2A2] transition-all text-slate-800"
                         />
                       </div>
                       <div className="space-y-2">
@@ -1508,7 +1506,7 @@ export default function LandingPage() {
                           placeholder="Ex: partner@domain.com"
                           value={leadForm.emailId}
                           onChange={(e) => setLeadForm({ ...leadForm, emailId: e.target.value })}
-                          className="w-full px-5 py-3.5 text-sm rounded-2xl border border-slate-200 bg-slate-50/50 focus:outline-none focus:ring-2 focus:ring-[#FA0272]/20 focus:border-[#FA0272] transition-all text-slate-800"
+                          className="w-full px-5 py-3.5 text-sm rounded-2xl border border-slate-200 bg-slate-50/50 focus:outline-none focus:ring-2 focus:ring-[#0AA2A2]/20 focus:border-[#0AA2A2] transition-all text-slate-800"
                         />
                       </div>
                     </div>
@@ -1521,7 +1519,7 @@ export default function LandingPage() {
                         placeholder="Ex: Madhapur, Hyderabad, Telangana"
                         value={leadForm.location}
                         onChange={(e) => setLeadForm({ ...leadForm, location: e.target.value })}
-                        className="w-full px-5 py-3.5 text-sm rounded-2xl border border-slate-200 bg-slate-50/50 focus:outline-none focus:ring-2 focus:ring-[#FA0272]/20 focus:border-[#FA0272] transition-all text-slate-800"
+                        className="w-full px-5 py-3.5 text-sm rounded-2xl border border-slate-200 bg-slate-50/50 focus:outline-none focus:ring-2 focus:ring-[#0AA2A2]/20 focus:border-[#0AA2A2] transition-all text-slate-800"
                       />
                     </div>
 
@@ -1529,7 +1527,7 @@ export default function LandingPage() {
                       <button
                         type="submit"
                         disabled={submittingLead}
-                        className="flex-1 bg-slate-900 text-white hover:bg-[#FA0272] px-8 py-4 rounded-2xl font-bold text-sm transition-all duration-300 shadow-md cursor-pointer disabled:opacity-50 flex items-center justify-center gap-2"
+                        className="flex-1 bg-slate-900 text-white hover:bg-[#0AA2A2] px-8 py-4 rounded-2xl font-bold text-sm transition-all duration-300 shadow-md cursor-pointer disabled:opacity-50 flex items-center justify-center gap-2"
                       >
                         {submittingLead ? (
                           <>
@@ -1556,7 +1554,7 @@ export default function LandingPage() {
 
             {/* Simple Footer */}
             <footer className="bg-slate-50 border-t border-slate-200/50 py-8 text-center text-xs text-slate-400 font-medium shrink-0">
-              <p>© 2026 {APP_CONFIG?.NAME || "SwitchEats"} Technologies Inc. All rights reserved.</p>
+              <p>© 2026 {APP_CONFIG?.NAME || "Appzeto Food"} Technologies Inc. All rights reserved.</p>
             </footer>
           </motion.div>
         )}
@@ -1568,21 +1566,20 @@ export default function LandingPage() {
             exit={{ x: "100%" }}
             transition={{ type: "spring", damping: 28, stiffness: 220 }}
             data-lenis-prevent
-            className="fixed inset-0 z-[100] w-screen h-screen bg-[#07080B] text-slate-100 overflow-y-auto flex flex-col selection:bg-[#FA0272] selection:text-white"
+            className="fixed inset-0 z-[100] w-screen h-screen bg-[#07080B] text-slate-100 overflow-y-auto flex flex-col selection:bg-[#0AA2A2] selection:text-white"
           >
             {/* Ambient Cyberpunk Background Lights - Electric Purple/Indigo and Hot Pink */}
-            <div className="absolute top-0 right-0 w-[50vw] h-[50vw] bg-[#FA0272]/5 rounded-full blur-[140px] pointer-events-none z-0" />
+            <div className="absolute top-0 right-0 w-[50vw] h-[50vw] bg-[#0AA2A2]/5 rounded-full blur-[140px] pointer-events-none z-0" />
             <div className="absolute bottom-0 left-0 w-[40vw] h-[40vw] bg-indigo-500/5 rounded-full blur-[120px] pointer-events-none z-0" />
 
             {/* Sticky Cyber Header */}
             <header className="sticky top-0 w-full z-50 px-6 py-6 md:px-12 lg:px-20 flex items-center justify-between bg-[#07080B]/90 backdrop-blur-md border-b border-slate-800/80 shrink-0">
-              <div className="text-2xl font-black text-white tracking-tighter">
-                {APP_CONFIG?.NAME || "SwitchEats"}
-                <span className="text-[#FA0272]">.</span>
+              <div className="bg-white rounded-xl px-3 py-1.5">
+                <img src={appzetoLogo} alt={APP_CONFIG?.NAME || "Appzeto Food"} className="h-9 md:h-10 w-auto" />
               </div>
               <button
                 onClick={() => setIsDeliveryOpen(false)}
-                className="group flex items-center gap-2 bg-slate-900 border border-slate-800 text-white px-5 py-2.5 rounded-full text-xs font-bold hover:bg-[#FA0272] hover:border-[#FA0272] transition-all duration-300 shadow-md hover:shadow-lg cursor-pointer"
+                className="group flex items-center gap-2 bg-slate-900 border border-slate-800 text-white px-5 py-2.5 rounded-full text-xs font-bold hover:bg-[#0AA2A2] hover:border-[#0AA2A2] transition-all duration-300 shadow-md hover:shadow-lg cursor-pointer"
               >
                 <ArrowLeft className="w-3.5 h-3.5 group-hover:-translate-x-0.5 transition-transform" />
                 Back to Home
@@ -1594,15 +1591,15 @@ export default function LandingPage() {
 
               {/* Cinematic Page Title - Cyber Centered HUD Accent */}
               <div className="max-w-4xl space-y-6 text-center mx-auto mb-4">
-                <span className="inline-flex items-center gap-2 text-[#FA0272] font-black tracking-widest uppercase text-xs bg-[#FA0272]/15 border border-[#FA0272]/30 px-4 py-2 rounded-full animate-pulse">
-                  <Bike className="w-4 h-4 text-[#FA0272]" /> Active Captain HUD Dashboard
+                <span className="inline-flex items-center gap-2 text-[#0AA2A2] font-black tracking-widest uppercase text-xs bg-[#0AA2A2]/15 border border-[#0AA2A2]/30 px-4 py-2 rounded-full animate-pulse">
+                  <Bike className="w-4 h-4 text-[#0AA2A2]" /> Active Captain HUD Dashboard
                 </span>
                 <h1 className="text-5xl md:text-7xl font-black leading-[1.05] tracking-tight text-white">
                   Drive on Your Terms. <br />
-                  <span className="text-transparent bg-clip-text bg-gradient-to-br from-[#FA0272] to-indigo-400 font-extrabold italic font-light">Earn More & Cash Out Faster.</span>
+                  <span className="text-transparent bg-clip-text bg-gradient-to-br from-[#0AA2A2] to-indigo-400 font-extrabold italic font-light">Earn More & Cash Out Faster.</span>
                 </h1>
                 <p className="text-xl text-slate-400 font-light leading-relaxed max-w-3xl mx-auto">
-                  Join the elite squad of SwitchEats Captains. Secure the most competitive distance-based payout structure, absolute route clarity, weekly settlements, and <strong>keep 100% of your customer tips</strong>.
+                  Join the elite squad of Appzeto Food Captains. Secure the most competitive distance-based payout structure, absolute route clarity, weekly settlements, and <strong>keep 100% of your customer tips</strong>.
                 </p>
               </div>
 
@@ -1613,7 +1610,7 @@ export default function LandingPage() {
                 <div className="absolute top-[-50%] right-[-10%] w-[350px] h-[350px] bg-indigo-500/10 rounded-full blur-[90px] pointer-events-none" />
 
                 <div className="flex-1 space-y-6 relative z-10">
-                  <div className="inline-block text-[10px] uppercase tracking-widest font-black text-[#FA0272] bg-[#FA0272]/10 border border-[#FA0272]/20 px-3 py-1.5 rounded-full">
+                  <div className="inline-block text-[10px] uppercase tracking-widest font-black text-[#0AA2A2] bg-[#0AA2A2]/10 border border-[#0AA2A2]/20 px-3 py-1.5 rounded-full">
                     Squad Expanding: Telangana Core Hubs
                   </div>
                   <h2 className="text-3xl md:text-4xl font-black leading-tight tracking-tight">Join the active delivery crew</h2>
@@ -1626,7 +1623,7 @@ export default function LandingPage() {
                       href="https://apps.apple.com/in/app/switcheats-captain/id6766778164"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="flex items-center justify-center gap-3 bg-white text-slate-950 hover:bg-[#FA0272] hover:text-white px-8 py-4 rounded-2xl font-bold transition-all duration-300 text-sm shadow-md cursor-pointer text-center"
+                      className="flex items-center justify-center gap-3 bg-white text-slate-950 hover:bg-[#0AA2A2] hover:text-white px-8 py-4 rounded-2xl font-bold transition-all duration-300 text-sm shadow-md cursor-pointer text-center"
                     >
                       <Apple className="w-5 h-5" /> iOS App Store
                     </a>
@@ -1634,7 +1631,7 @@ export default function LandingPage() {
                       href="https://play.google.com/store/apps/details?id=com.switcheats.delivery1"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="flex items-center justify-center gap-3 bg-slate-800 border border-slate-800 text-white hover:bg-[#FA0272] hover:border-[#FA0272] px-8 py-4 rounded-2xl font-bold transition-all duration-300 text-sm shadow-md cursor-pointer text-center"
+                      className="flex items-center justify-center gap-3 bg-slate-800 border border-slate-800 text-white hover:bg-[#0AA2A2] hover:border-[#0AA2A2] px-8 py-4 rounded-2xl font-bold transition-all duration-300 text-sm shadow-md cursor-pointer text-center"
                     >
                       <Play className="w-5 h-5" /> Android Play Store
                     </a>
@@ -1653,7 +1650,7 @@ export default function LandingPage() {
                         <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-ping" />
                         <span className="text-[9px] font-black uppercase tracking-wider text-slate-400">Captain On-Duty</span>
                       </div>
-                      <span className="text-[8px] text-[#FA0272] font-black tracking-widest bg-[#FA0272]/15 px-2 py-0.5 rounded border border-[#FA0272]/30">GPS Active</span>
+                      <span className="text-[8px] text-[#0AA2A2] font-black tracking-widest bg-[#0AA2A2]/15 px-2 py-0.5 rounded border border-[#0AA2A2]/30">GPS Active</span>
                     </div>
 
                     {/* Compass/GPS HUD Area */}
@@ -1670,7 +1667,7 @@ export default function LandingPage() {
                           <motion.path
                             d="M10,20 C40,5 60,35 90,20"
                             fill="none"
-                            stroke="#FA0272"
+                            stroke="#0AA2A2"
                             strokeWidth="2"
                             strokeDasharray="4 4"
                             animate={{ strokeDashoffset: [0, -20] }}
@@ -1679,7 +1676,7 @@ export default function LandingPage() {
                           {/* Point A */}
                           <circle cx="10" cy="20" r="3.5" fill="#4F46E5" />
                           {/* Point B */}
-                          <circle cx="90" cy="20" r="3.5" fill="#FA0272" className="animate-pulse" />
+                          <circle cx="90" cy="20" r="3.5" fill="#0AA2A2" className="animate-pulse" />
                         </svg>
                       </div>
 
@@ -1690,7 +1687,7 @@ export default function LandingPage() {
                     </div>
 
                     {/* Accept Request button */}
-                    <div className="bg-gradient-to-r from-[#FA0272] to-indigo-600 text-white text-[10px] font-black text-center py-2.5 rounded-xl uppercase tracking-wider shrink-0 cursor-pointer shadow-lg shadow-pink-500/20">
+                    <div className="bg-gradient-to-r from-[#0AA2A2] to-indigo-600 text-white text-[10px] font-black text-center py-2.5 rounded-xl uppercase tracking-wider shrink-0 cursor-pointer shadow-lg shadow-pink-500/20">
                       Deliver Order
                     </div>
                   </div>
@@ -1703,16 +1700,16 @@ export default function LandingPage() {
                 {/* Benefit 1 */}
                 <div className="group bg-slate-900/40 border border-slate-800/80 rounded-[2rem] p-8 lg:p-10 hover:shadow-2xl hover:shadow-pink-500/5 hover:border-pink-500/30 hover:-translate-y-1 transition-all duration-500 flex flex-col justify-between">
                   <div>
-                    <div className="w-14 h-14 rounded-2xl bg-[#FA0272]/10 border border-[#FA0272]/20 flex items-center justify-center text-[#FA0272] mb-6 group-hover:scale-110 transition-transform">
+                    <div className="w-14 h-14 rounded-2xl bg-[#0AA2A2]/10 border border-[#0AA2A2]/20 flex items-center justify-center text-[#0AA2A2] mb-6 group-hover:scale-110 transition-transform">
                       <Heart className="w-7 h-7" />
                     </div>
                     <h3 className="text-2xl font-black text-white mb-3 tracking-tight">Keep 100% Customer Tips</h3>
                     <p className="text-slate-400 font-light leading-relaxed">
-                      Every single rupee that a grateful customer tips you belongs entirely to you. SwitchEats takes zero cuts from your extra rewards. Honest payouts, guaranteed.
+                      Every single rupee that a grateful customer tips you belongs entirely to you. Appzeto Food takes zero cuts from your extra rewards. Honest payouts, guaranteed.
                     </p>
                   </div>
                   <div className="mt-8 pt-6 border-t border-slate-800/60 flex items-center gap-3">
-                    <Zap className="w-4 h-4 text-[#FA0272]" />
+                    <Zap className="w-4 h-4 text-[#0AA2A2]" />
                     <span className="text-xs font-bold text-slate-500 uppercase tracking-wider">Respecting Captain Labor</span>
                   </div>
                 </div>
@@ -1720,7 +1717,7 @@ export default function LandingPage() {
                 {/* Benefit 2 */}
                 <div className="group bg-slate-900/40 border border-slate-800/80 rounded-[2rem] p-8 lg:p-10 hover:shadow-2xl hover:shadow-pink-500/5 hover:border-pink-500/30 hover:-translate-y-1 transition-all duration-500 flex flex-col justify-between">
                   <div>
-                    <div className="w-14 h-14 rounded-2xl bg-[#FA0272]/10 border border-[#FA0272]/20 flex items-center justify-center text-[#FA0272] mb-6 group-hover:scale-110 transition-transform">
+                    <div className="w-14 h-14 rounded-2xl bg-[#0AA2A2]/10 border border-[#0AA2A2]/20 flex items-center justify-center text-[#0AA2A2] mb-6 group-hover:scale-110 transition-transform">
                       <Clock className="w-7 h-7" />
                     </div>
                     <h3 className="text-2xl font-black text-white mb-3 tracking-tight">Absolute Schedule Freedom</h3>
@@ -1729,7 +1726,7 @@ export default function LandingPage() {
                     </p>
                   </div>
                   <div className="mt-8 pt-6 border-t border-slate-800/60 flex items-center gap-3">
-                    <ShieldCheck className="w-4 h-4 text-[#FA0272]" />
+                    <ShieldCheck className="w-4 h-4 text-[#0AA2A2]" />
                     <span className="text-xs font-bold text-slate-500 uppercase tracking-wider">Flexible Lifestyle First</span>
                   </div>
                 </div>
@@ -1737,16 +1734,16 @@ export default function LandingPage() {
                 {/* Benefit 3 */}
                 <div className="group bg-slate-900/40 border border-slate-800/80 rounded-[2rem] p-8 lg:p-10 hover:shadow-2xl hover:shadow-pink-500/5 hover:border-pink-500/30 hover:-translate-y-1 transition-all duration-500 flex flex-col justify-between">
                   <div>
-                    <div className="w-14 h-14 rounded-2xl bg-[#FA0272]/10 border border-[#FA0272]/20 flex items-center justify-center text-[#FA0272] mb-6 group-hover:scale-110 transition-transform">
+                    <div className="w-14 h-14 rounded-2xl bg-[#0AA2A2]/10 border border-[#0AA2A2]/20 flex items-center justify-center text-[#0AA2A2] mb-6 group-hover:scale-110 transition-transform">
                       <TrendingUp className="w-7 h-7" />
                     </div>
                     <h3 className="text-2xl font-black text-white mb-3 tracking-tight">Fast Weekly Wallet Payouts</h3>
                     <p className="text-slate-400 font-light leading-relaxed">
-                      Never wait weeks to enjoy your hard-earned rewards. SwitchEats settles your total earnings straight into your active digital wallet every single week, cleanly and securely.
+                      Never wait weeks to enjoy your hard-earned rewards. Appzeto Food settles your total earnings straight into your active digital wallet every single week, cleanly and securely.
                     </p>
                   </div>
                   <div className="mt-8 pt-6 border-t border-slate-800/60 flex items-center gap-3">
-                    <Map className="w-4 h-4 text-[#FA0272]" />
+                    <Map className="w-4 h-4 text-[#0AA2A2]" />
                     <span className="text-xs font-bold text-slate-500 uppercase tracking-wider">Consistent Financial Flow</span>
                   </div>
                 </div>
@@ -1754,7 +1751,7 @@ export default function LandingPage() {
                 {/* Benefit 4 */}
                 <div className="group bg-slate-900/40 border border-slate-800/80 rounded-[2rem] p-8 lg:p-10 hover:shadow-2xl hover:shadow-pink-500/5 hover:border-pink-500/30 hover:-translate-y-1 transition-all duration-500 flex flex-col justify-between">
                   <div>
-                    <div className="w-14 h-14 rounded-2xl bg-[#FA0272]/10 border border-[#FA0272]/20 flex items-center justify-center text-[#FA0272] mb-6 group-hover:scale-110 transition-transform">
+                    <div className="w-14 h-14 rounded-2xl bg-[#0AA2A2]/10 border border-[#0AA2A2]/20 flex items-center justify-center text-[#0AA2A2] mb-6 group-hover:scale-110 transition-transform">
                       <Users className="w-7 h-7" />
                     </div>
                     <h3 className="text-2xl font-black text-white mb-3 tracking-tight">Dedicated Captain Care</h3>
@@ -1763,7 +1760,7 @@ export default function LandingPage() {
                     </p>
                   </div>
                   <div className="mt-8 pt-6 border-t border-slate-800/60 flex items-center gap-3">
-                    <Users className="w-4 h-4 text-[#FA0272]" />
+                    <Users className="w-4 h-4 text-[#0AA2A2]" />
                     <span className="text-xs font-bold text-slate-500 uppercase tracking-wider">Supported Every Mile</span>
                   </div>
                 </div>
@@ -1772,14 +1769,14 @@ export default function LandingPage() {
 
               {/* Bottom Call to Action */}
               <div className="text-center py-12 md:py-20 border-t border-slate-800/80 flex flex-col items-center gap-6 shrink-0">
-                <h3 className="text-3xl md:text-4xl font-black text-white">Start Earning with SwitchEats</h3>
+                <h3 className="text-3xl md:text-4xl font-black text-white">Start Earning with Appzeto Food</h3>
                 <p className="text-slate-400 max-w-lg font-light text-sm md:text-base">
                   Get on the road and empower the local neighborhood restaurant ecosystem while securing premium distance-based earnings.
                 </p>
                 <div className="flex gap-4 mt-2">
                   <button
                     onClick={() => setIsDeliveryOpen(false)}
-                    className="bg-slate-900 hover:bg-[#FA0272] text-white border border-slate-800 hover:border-[#FA0272] px-8 py-4 rounded-full font-bold text-sm transition-all duration-300 shadow-md cursor-pointer"
+                    className="bg-slate-900 hover:bg-[#0AA2A2] text-white border border-slate-800 hover:border-[#0AA2A2] px-8 py-4 rounded-full font-bold text-sm transition-all duration-300 shadow-md cursor-pointer"
                   >
                     Return to Homepage
                   </button>
@@ -1790,7 +1787,7 @@ export default function LandingPage() {
 
             {/* Simple Footer */}
             <footer className="bg-slate-950 border-t border-slate-900 py-8 text-center text-xs text-slate-505 font-medium shrink-0">
-              <p>© 2026 {APP_CONFIG?.NAME || "SwitchEats"} Technologies Inc. All rights reserved.</p>
+              <p>© 2026 {APP_CONFIG?.NAME || "Appzeto Food"} Technologies Inc. All rights reserved.</p>
             </footer>
           </motion.div>
         )}

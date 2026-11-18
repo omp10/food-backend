@@ -62,7 +62,7 @@ export default function DeliveryCMSPage({ endpoint, title: defaultTitle, module 
     return (
       <div className="min-h-screen bg-white flex items-center justify-center p-6">
         <div className="flex flex-col items-center gap-4">
-          <Loader2 className="h-10 w-10 animate-spin text-[#E23744]" />
+          <Loader2 className="h-10 w-10 animate-spin text-[#0AA2A2]" />
           <p className="text-gray-500 font-bold uppercase tracking-widest text-xs">Loading...</p>
         </div>
       </div>
@@ -87,21 +87,21 @@ export default function DeliveryCMSPage({ endpoint, title: defaultTitle, module 
             {/* Support Specific Header Cards */}
             {(endpoint.includes('support') || pageData.title?.toLowerCase().includes('support')) && (
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-10">
-                <div className="bg-gray-50 dark:bg-zinc-900/50 p-6 rounded-2xl border border-gray-100 dark:border-zinc-800 flex flex-col items-center text-center group transition-all hover:border-[#E23744]/30">
+                <div className="bg-gray-50 dark:bg-zinc-900/50 p-6 rounded-2xl border border-gray-100 dark:border-zinc-800 flex flex-col items-center text-center group transition-all hover:border-[#0AA2A2]/30">
                   <div className="w-12 h-12 bg-white dark:bg-zinc-800 rounded-xl flex items-center justify-center mb-4 shadow-sm group-hover:scale-110 transition-transform">
-                    <Mail className="w-6 h-6 text-[#E23744]" />
+                    <Mail className="w-6 h-6 text-[#0AA2A2]" />
                   </div>
                   <h3 className="text-xs font-bold text-gray-900 dark:text-white uppercase tracking-wider mb-2">Partner Email</h3>
                   <p className="text-gray-500 dark:text-gray-400 text-sm font-medium">{pageData.email || 'delivery@switcheats.com'}</p>
-                  <a href={`mailto:${pageData.email || 'delivery@switcheats.com'}`} className="mt-4 text-[10px] font-black text-[#E23744] uppercase tracking-widest hover:underline">Write to us</a>
+                  <a href={`mailto:${pageData.email || 'delivery@switcheats.com'}`} className="mt-4 text-[10px] font-black text-[#0AA2A2] uppercase tracking-widest hover:underline">Write to us</a>
                 </div>
-                <div className="bg-gray-50 dark:bg-zinc-900/50 p-6 rounded-2xl border border-gray-100 dark:border-zinc-800 flex flex-col items-center text-center group transition-all hover:border-[#E23744]/30">
+                <div className="bg-gray-50 dark:bg-zinc-900/50 p-6 rounded-2xl border border-gray-100 dark:border-zinc-800 flex flex-col items-center text-center group transition-all hover:border-[#0AA2A2]/30">
                   <div className="w-12 h-12 bg-white dark:bg-zinc-800 rounded-xl flex items-center justify-center mb-4 shadow-sm group-hover:scale-110 transition-transform">
-                    <Phone className="w-6 h-6 text-[#E23744]" />
+                    <Phone className="w-6 h-6 text-[#0AA2A2]" />
                   </div>
                   <h3 className="text-xs font-bold text-gray-900 dark:text-white uppercase tracking-wider mb-2">Partner Support</h3>
                   <p className="text-gray-500 dark:text-gray-400 text-sm font-medium">{pageData.mobile || '+91 00000 00000'}</p>
-                  <a href={`tel:${pageData.mobile}`} className="mt-4 text-[10px] font-black text-[#E23744] uppercase tracking-widest hover:underline">Request Call</a>
+                  <a href={`tel:${pageData.mobile}`} className="mt-4 text-[10px] font-black text-[#0AA2A2] uppercase tracking-widest hover:underline">Request Call</a>
                 </div>
               </div>
             )}
@@ -130,7 +130,7 @@ export default function DeliveryCMSPage({ endpoint, title: defaultTitle, module 
                   ].map((faq, idx) => (
                     <div key={idx} className="space-y-2">
                       <h4 className="text-sm font-bold text-gray-900 dark:text-white flex items-center gap-2">
-                        <MessageSquare className="w-4 h-4 text-[#E23744]" /> {faq.q}
+                        <MessageSquare className="w-4 h-4 text-[#0AA2A2]" /> {faq.q}
                       </h4>
                       <p className="text-sm text-gray-500 dark:text-gray-400 leading-relaxed pl-6">{faq.a}</p>
                     </div>
@@ -139,14 +139,14 @@ export default function DeliveryCMSPage({ endpoint, title: defaultTitle, module 
 
                 <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-6">
                   <div className="flex items-start gap-4 p-4 rounded-xl bg-gray-50 dark:bg-zinc-900/30">
-                    <Clock className="w-5 h-5 text-[#E23744] mt-1" />
+                    <Clock className="w-5 h-5 text-[#0AA2A2] mt-1" />
                     <div>
                       <h4 className="text-[10px] font-bold text-gray-900 dark:text-white uppercase tracking-widest mb-1">Support Hours</h4>
                       <p className="text-[11px] text-gray-500 dark:text-gray-400">Partner support is available 24/7 during active delivery hours.</p>
                     </div>
                   </div>
                   <div className="flex items-start gap-4 p-4 rounded-xl bg-gray-50 dark:bg-zinc-900/30">
-                    <ShieldCheck className="w-5 h-5 text-[#E23744] mt-1" />
+                    <ShieldCheck className="w-5 h-5 text-[#0AA2A2] mt-1" />
                     <div>
                       <h4 className="text-[10px] font-bold text-gray-900 dark:text-white uppercase tracking-widest mb-1">Safety Policy</h4>
                       <p className="text-[11px] text-gray-500 dark:text-gray-400">We prioritize your safety. Report any incidents through the emergency channel.</p>
@@ -158,7 +158,7 @@ export default function DeliveryCMSPage({ endpoint, title: defaultTitle, module 
             
             <p className="mt-12 pt-6 border-t border-gray-100 text-center text-gray-400 text-[10px] uppercase tracking-widest">
               Last updated: {new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })} <br />
-              © {new Date().getFullYear()} SwitchEats. All Rights Reserved.
+              © {new Date().getFullYear()} Appzeto Food. All Rights Reserved.
             </p>
           </motion.div>
         </div>

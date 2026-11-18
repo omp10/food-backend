@@ -103,7 +103,7 @@ import {
   DropdownMenuTrigger,
 } from "@food/components/ui/dropdown-menu";
 import { useDeliveryLocation } from "@food/context/DeliveryLocationContext";
-import quickSpicyLogo from "@food/assets/switcheats-logo.png";
+import quickSpicyLogo from "@food/assets/appzeto-food-logo.png";
 import offerImage from "@food/assets/offerimage.png";
 import api, { restaurantAPI, adminAPI } from "@food/api";
 import { usePublicAppConfig } from "@food/context/PublicAppConfigContext";
@@ -641,14 +641,14 @@ const RestaurantCard = React.memo(({
                 {/* Restaurant Name & Rating */}
                 <div className="flex items-start justify-between gap-2 mb-2 lg:mb-3">
                   <div className="flex-1 min-w-0">
-                    <h3 className="text-lg lg:text-2xl font-medium text-gray-950 dark:text-white line-clamp-1 leading-tight tracking-tight transition-colors duration-300 group-hover:text-[#FA0272]">
+                    <h3 className="text-lg lg:text-2xl font-medium text-gray-950 dark:text-white line-clamp-1 leading-tight tracking-tight transition-colors duration-300 group-hover:text-[#0AA2A2]">
                       {restaurant.name}
                     </h3>
                     <div className="flex flex-wrap items-center gap-2 mt-2">
                       <span
                         className={`inline-flex rounded-full px-3 py-1 text-[10px] font-semibold uppercase tracking-widest shadow-sm ${availability.isOpen ? "" : "bg-gray-400 text-white"}`}
                         style={availability.isOpen ? {
-                          backgroundColor: "var(--module-theme-color, #FA0272)",
+                          backgroundColor: "var(--module-theme-color, #0AA2A2)",
                           color: "#ffffff",
                           boxShadow: "0 4px 10px rgba(var(--module-theme-rgb, 250,2,114), 0.25)",
                         } : undefined}
@@ -676,7 +676,7 @@ const RestaurantCard = React.memo(({
                   <div
                     className={`flex-shrink-0 ${Number(restaurant.rating) > 0 ? "" : "bg-gray-400"} text-white px-3 py-1.5 rounded-2xl flex items-center gap-1.5 shadow-md transform transition-transform duration-300 group-hover:scale-110`}
                     style={Number(restaurant.rating) > 0 ? {
-                      backgroundColor: "var(--module-theme-color, #FA0272)",
+                      backgroundColor: "var(--module-theme-color, #0AA2A2)",
                       boxShadow: "0 6px 14px rgba(var(--module-theme-rgb, 250,2,114), 0.30)",
                     } : undefined}
                   >
@@ -3035,7 +3035,7 @@ export default function Home() {
                 className="flex-shrink-0 flex flex-col items-center gap-2 group transition-all duration-300 hover:-translate-y-1"
                 style={{ animation: `fade-in-up 0.5s ease-out forwards ${index * 0.05}s`, opacity: 0 }}
               >
-                <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-full overflow-hidden shadow-sm border border-gray-100 dark:border-gray-800 group-hover:border-[#EB590E] transition-colors">
+                <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-full overflow-hidden shadow-sm border border-gray-100 dark:border-gray-800 group-hover:border-[#0AA2A2] transition-colors">
                   <OptimizedImage
                     src={category.image}
                     alt={category.name}
@@ -3056,8 +3056,8 @@ export default function Home() {
               className="flex-shrink-0 flex flex-col items-center gap-2 cursor-pointer group"
               onClick={() => navigate("/food/user/categories")}
             >
-              <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-orange-50 dark:bg-orange-950 flex items-center justify-center border border-orange-100 group-hover:border-[#EB590E] transition-all">
-                <Plus className="w-6 h-6 text-[#EB590E]" />
+              <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-orange-50 dark:bg-orange-950 flex items-center justify-center border border-orange-100 group-hover:border-[#0AA2A2] transition-all">
+                <Plus className="w-6 h-6 text-[#0AA2A2]" />
               </div>
               <span className="text-xs font-medium text-gray-700">See All</span>
             </div>
@@ -3279,7 +3279,7 @@ export default function Home() {
                           <div
                             className={`absolute bottom-2 left-2 px-2 py-0.5 rounded-lg ${Number(restaurant.rating) > 0 ? "text-white font-medium" : "bg-gray-200/90 text-gray-600 font-medium"} text-[10px] shadow-lg border border-white/10`}
                             style={Number(restaurant.rating) > 0 ? {
-                              backgroundColor: "var(--module-theme-color, #FA0272)",
+                              backgroundColor: "var(--module-theme-color, #0AA2A2)",
                               boxShadow: "0 4px 10px rgba(var(--module-theme-rgb, 250,2,114), 0.25)",
                             } : undefined}
                           >
@@ -3463,7 +3463,7 @@ export default function Home() {
                       setSortBy(null);
                       setSelectedCuisine(null);
                     }}
-                    className="text-[#EB590E] font-medium text-sm">
+                    className="text-[#0AA2A2] font-medium text-sm">
                     Clear all
                   </button>
                 </div>
@@ -3500,11 +3500,11 @@ export default function Home() {
                           }}
                           className={`flex flex-col items-center gap-1 py-4 px-2 text-center relative transition-colors ${
                             isActive
-                              ? "bg-white dark:bg-[#1a1a1a] text-[#EB590E]"
+                              ? "bg-white dark:bg-[#1a1a1a] text-[#0AA2A2]"
                               : "text-gray-500 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-800"
                           }`}>
                           {isActive && (
-                            <div className="absolute left-0 top-0 bottom-0 w-1 bg-[#EB590E] rounded-r" />
+                            <div className="absolute left-0 top-0 bottom-0 w-1 bg-[#0AA2A2] rounded-r" />
                           )}
                           <Icon className="h-5 w-5" strokeWidth={1.5} />
                           <span className="text-xs font-medium leading-tight">
@@ -3540,11 +3540,11 @@ export default function Home() {
                             onClick={() => setSortBy(option.id)}
                             className={`px-4 py-3 rounded-xl border text-left transition-colors ${
                               sortBy === option.id
-                                ? "border-[#EB590E] bg-[#FFF2EB] dark:bg-green-900/20"
-                                : "border-gray-200 dark:border-gray-800 hover:border-[#EB590E]"
+                                ? "border-[#0AA2A2] bg-[#E6F7F7] dark:bg-green-900/20"
+                                : "border-gray-200 dark:border-gray-800 hover:border-[#0AA2A2]"
                             }`}>
                             <span
-                              className={`text-sm font-medium ${sortBy === option.id ? "text-[#EB590E]" : "text-gray-700 dark:text-gray-300"}`}>
+                              className={`text-sm font-medium ${sortBy === option.id ? "text-[#0AA2A2]" : "text-gray-700 dark:text-gray-300"}`}>
                               {option.label}
                             </span>
                           </button>
@@ -3565,15 +3565,15 @@ export default function Home() {
                           onClick={() => toggleFilter("delivery-under-30")}
                           className={`flex flex-col items-center gap-2 p-4 rounded-xl border transition-colors ${
                             activeFilters.has("delivery-under-30")
-                              ? "border-[#EB590E] bg-[#FFF2EB] dark:bg-green-900/20"
-                              : "border-gray-200 dark:border-gray-800 hover:border-[#EB590E]"
+                              ? "border-[#0AA2A2] bg-[#E6F7F7] dark:bg-green-900/20"
+                              : "border-gray-200 dark:border-gray-800 hover:border-[#0AA2A2]"
                           }`}>
                           <Timer
-                            className={`h-6 w-6 ${activeFilters.has("delivery-under-30") ? "text-[#EB590E]" : "text-gray-600 dark:text-gray-400"}`}
+                            className={`h-6 w-6 ${activeFilters.has("delivery-under-30") ? "text-[#0AA2A2]" : "text-gray-600 dark:text-gray-400"}`}
                             strokeWidth={1.5}
                           />
                           <span
-                            className={`text-sm font-medium ${activeFilters.has("delivery-under-30") ? "text-[#EB590E]" : "text-gray-700 dark:text-gray-300"}`}>
+                            className={`text-sm font-medium ${activeFilters.has("delivery-under-30") ? "text-[#0AA2A2]" : "text-gray-700 dark:text-gray-300"}`}>
                             Under 30 mins
                           </span>
                         </button>
@@ -3581,15 +3581,15 @@ export default function Home() {
                           onClick={() => toggleFilter("delivery-under-45")}
                           className={`flex flex-col items-center gap-2 p-4 rounded-xl border transition-colors ${
                             activeFilters.has("delivery-under-45")
-                              ? "border-[#EB590E] bg-[#FFF2EB] dark:bg-green-900/20"
-                              : "border-gray-200 dark:border-gray-800 hover:border-[#EB590E]"
+                              ? "border-[#0AA2A2] bg-[#E6F7F7] dark:bg-green-900/20"
+                              : "border-gray-200 dark:border-gray-800 hover:border-[#0AA2A2]"
                           }`}>
                           <Timer
-                            className={`h-6 w-6 ${activeFilters.has("delivery-under-45") ? "text-[#EB590E]" : "text-gray-600 dark:text-gray-400"}`}
+                            className={`h-6 w-6 ${activeFilters.has("delivery-under-45") ? "text-[#0AA2A2]" : "text-gray-600 dark:text-gray-400"}`}
                             strokeWidth={1.5}
                           />
                           <span
-                            className={`text-sm font-medium ${activeFilters.has("delivery-under-45") ? "text-[#EB590E]" : "text-gray-700 dark:text-gray-300"}`}>
+                            className={`text-sm font-medium ${activeFilters.has("delivery-under-45") ? "text-[#0AA2A2]" : "text-gray-700 dark:text-gray-300"}`}>
                             Under 45 mins
                           </span>
                         </button>
@@ -3609,14 +3609,14 @@ export default function Home() {
                           onClick={() => toggleFilter("rating-35-plus")}
                           className={`flex flex-col items-center gap-2 p-4 rounded-xl border transition-colors ${
                             activeFilters.has("rating-35-plus")
-                              ? "border-[#EB590E] bg-[#FFF2EB] dark:bg-green-900/20"
-                              : "border-gray-200 dark:border-gray-800 hover:border-[#EB590E]"
+                              ? "border-[#0AA2A2] bg-[#E6F7F7] dark:bg-green-900/20"
+                              : "border-gray-200 dark:border-gray-800 hover:border-[#0AA2A2]"
                           }`}>
                           <Star
-                            className={`h-6 w-6 ${activeFilters.has("rating-35-plus") ? "text-[#EB590E] fill-[#EB590E]" : "text-gray-400 dark:text-gray-500"}`}
+                            className={`h-6 w-6 ${activeFilters.has("rating-35-plus") ? "text-[#0AA2A2] fill-[#0AA2A2]" : "text-gray-400 dark:text-gray-500"}`}
                           />
                           <span
-                            className={`text-sm font-medium ${activeFilters.has("rating-35-plus") ? "text-[#EB590E]" : "text-gray-700 dark:text-gray-300"}`}>
+                            className={`text-sm font-medium ${activeFilters.has("rating-35-plus") ? "text-[#0AA2A2]" : "text-gray-700 dark:text-gray-300"}`}>
                             Rated 3.5+
                           </span>
                         </button>
@@ -3624,14 +3624,14 @@ export default function Home() {
                           onClick={() => toggleFilter("rating-4-plus")}
                           className={`flex flex-col items-center gap-2 p-4 rounded-xl border transition-colors ${
                             activeFilters.has("rating-4-plus")
-                              ? "border-[#EB590E] bg-[#FFF2EB] dark:bg-green-900/20"
-                              : "border-gray-200 dark:border-gray-800 hover:border-[#EB590E]"
+                              ? "border-[#0AA2A2] bg-[#E6F7F7] dark:bg-green-900/20"
+                              : "border-gray-200 dark:border-gray-800 hover:border-[#0AA2A2]"
                           }`}>
                           <Star
-                            className={`h-6 w-6 ${activeFilters.has("rating-4-plus") ? "text-[#EB590E] fill-[#EB590E]" : "text-gray-400 dark:text-gray-500"}`}
+                            className={`h-6 w-6 ${activeFilters.has("rating-4-plus") ? "text-[#0AA2A2] fill-[#0AA2A2]" : "text-gray-400 dark:text-gray-500"}`}
                           />
                           <span
-                            className={`text-sm font-medium ${activeFilters.has("rating-4-plus") ? "text-[#EB590E]" : "text-gray-700 dark:text-gray-300"}`}>
+                            className={`text-sm font-medium ${activeFilters.has("rating-4-plus") ? "text-[#0AA2A2]" : "text-gray-700 dark:text-gray-300"}`}>
                             Rated 4.0+
                           </span>
                         </button>
@@ -3639,14 +3639,14 @@ export default function Home() {
                           onClick={() => toggleFilter("rating-45-plus")}
                           className={`flex flex-col items-center gap-2 p-4 rounded-xl border transition-colors ${
                             activeFilters.has("rating-45-plus")
-                              ? "border-[#EB590E] bg-[#FFF2EB] dark:bg-green-900/20"
-                              : "border-gray-200 dark:border-gray-800 hover:border-[#EB590E]"
+                              ? "border-[#0AA2A2] bg-[#E6F7F7] dark:bg-green-900/20"
+                              : "border-gray-200 dark:border-gray-800 hover:border-[#0AA2A2]"
                           }`}>
                           <Star
-                            className={`h-6 w-6 ${activeFilters.has("rating-45-plus") ? "text-[#EB590E] fill-[#EB590E]" : "text-gray-400 dark:text-gray-500"}`}
+                            className={`h-6 w-6 ${activeFilters.has("rating-45-plus") ? "text-[#0AA2A2] fill-[#0AA2A2]" : "text-gray-400 dark:text-gray-500"}`}
                           />
                           <span
-                            className={`text-sm font-medium ${activeFilters.has("rating-45-plus") ? "text-[#EB590E]" : "text-gray-700 dark:text-gray-300"}`}>
+                            className={`text-sm font-medium ${activeFilters.has("rating-45-plus") ? "text-[#0AA2A2]" : "text-gray-700 dark:text-gray-300"}`}>
                             Rated 4.5+
                           </span>
                         </button>
@@ -3666,15 +3666,15 @@ export default function Home() {
                           onClick={() => toggleFilter("distance-under-1km")}
                           className={`flex flex-col items-center gap-2 p-4 rounded-xl border transition-colors ${
                             activeFilters.has("distance-under-1km")
-                              ? "border-[#EB590E] bg-[#FFF2EB] dark:bg-green-900/20"
-                              : "border-gray-200 dark:border-gray-800 hover:border-[#EB590E]"
+                              ? "border-[#0AA2A2] bg-[#E6F7F7] dark:bg-green-900/20"
+                              : "border-gray-200 dark:border-gray-800 hover:border-[#0AA2A2]"
                           }`}>
                           <MapPin
-                            className={`h-6 w-6 ${activeFilters.has("distance-under-1km") ? "text-[#EB590E]" : "text-gray-600 dark:text-gray-400"}`}
+                            className={`h-6 w-6 ${activeFilters.has("distance-under-1km") ? "text-[#0AA2A2]" : "text-gray-600 dark:text-gray-400"}`}
                             strokeWidth={1.5}
                           />
                           <span
-                            className={`text-sm font-medium ${activeFilters.has("distance-under-1km") ? "text-[#EB590E]" : "text-gray-700 dark:text-gray-300"}`}>
+                            className={`text-sm font-medium ${activeFilters.has("distance-under-1km") ? "text-[#0AA2A2]" : "text-gray-700 dark:text-gray-300"}`}>
                             Under 1 km
                           </span>
                         </button>
@@ -3682,15 +3682,15 @@ export default function Home() {
                           onClick={() => toggleFilter("distance-under-2km")}
                           className={`flex flex-col items-center gap-2 p-4 rounded-xl border transition-colors ${
                             activeFilters.has("distance-under-2km")
-                              ? "border-[#EB590E] bg-[#FFF2EB] dark:bg-green-900/20"
-                              : "border-gray-200 dark:border-gray-800 hover:border-[#EB590E]"
+                              ? "border-[#0AA2A2] bg-[#E6F7F7] dark:bg-green-900/20"
+                              : "border-gray-200 dark:border-gray-800 hover:border-[#0AA2A2]"
                           }`}>
                           <MapPin
-                            className={`h-6 w-6 ${activeFilters.has("distance-under-2km") ? "text-[#EB590E]" : "text-gray-600 dark:text-gray-400"}`}
+                            className={`h-6 w-6 ${activeFilters.has("distance-under-2km") ? "text-[#0AA2A2]" : "text-gray-600 dark:text-gray-400"}`}
                             strokeWidth={1.5}
                           />
                           <span
-                            className={`text-sm font-medium ${activeFilters.has("distance-under-2km") ? "text-[#EB590E]" : "text-gray-700 dark:text-gray-300"}`}>
+                            className={`text-sm font-medium ${activeFilters.has("distance-under-2km") ? "text-[#0AA2A2]" : "text-gray-700 dark:text-gray-300"}`}>
                             Under 2 km
                           </span>
                         </button>
@@ -3710,11 +3710,11 @@ export default function Home() {
                           onClick={() => toggleFilter("price-under-200")}
                           className={`px-4 py-3 rounded-xl border text-left transition-colors ${
                             activeFilters.has("price-under-200")
-                              ? "border-[#EB590E] bg-[#FFF2EB] dark:bg-green-900/20"
-                              : "border-gray-200 dark:border-gray-800 hover:border-[#EB590E]"
+                              ? "border-[#0AA2A2] bg-[#E6F7F7] dark:bg-green-900/20"
+                              : "border-gray-200 dark:border-gray-800 hover:border-[#0AA2A2]"
                           }`}>
                           <span
-                            className={`text-sm font-medium ${activeFilters.has("price-under-200") ? "text-[#EB590E]" : "text-gray-700 dark:text-gray-300"}`}>
+                            className={`text-sm font-medium ${activeFilters.has("price-under-200") ? "text-[#0AA2A2]" : "text-gray-700 dark:text-gray-300"}`}>
                             Under ₹200
                           </span>
                         </button>
@@ -3722,11 +3722,11 @@ export default function Home() {
                           onClick={() => toggleFilter("price-under-500")}
                           className={`px-4 py-3 rounded-xl border text-left transition-colors ${
                             activeFilters.has("price-under-500")
-                              ? "border-[#EB590E] bg-[#FFF2EB] dark:bg-green-900/20"
-                              : "border-gray-200 dark:border-gray-800 hover:border-[#EB590E]"
+                              ? "border-[#0AA2A2] bg-[#E6F7F7] dark:bg-green-900/20"
+                              : "border-gray-200 dark:border-gray-800 hover:border-[#0AA2A2]"
                           }`}>
                           <span
-                            className={`text-sm font-medium ${activeFilters.has("price-under-500") ? "text-[#EB590E]" : "text-gray-700 dark:text-gray-300"}`}>
+                            className={`text-sm font-medium ${activeFilters.has("price-under-500") ? "text-[#0AA2A2]" : "text-gray-700 dark:text-gray-300"}`}>
                             Under ₹500
                           </span>
                         </button>
@@ -3748,11 +3748,11 @@ export default function Home() {
                           onClick={() => toggleFilter("top-rated")}
                           className={`px-4 py-3 rounded-xl border text-left transition-colors ${
                             activeFilters.has("top-rated")
-                              ? "border-[#EB590E] bg-[#FFF2EB] dark:bg-green-900/20"
-                              : "border-gray-200 dark:border-gray-800 hover:border-[#EB590E]"
+                              ? "border-[#0AA2A2] bg-[#E6F7F7] dark:bg-green-900/20"
+                              : "border-gray-200 dark:border-gray-800 hover:border-[#0AA2A2]"
                           }`}>
                           <span
-                            className={`text-sm font-medium ${activeFilters.has("top-rated") ? "text-[#EB590E]" : "text-gray-700 dark:text-gray-300"}`}>
+                            className={`text-sm font-medium ${activeFilters.has("top-rated") ? "text-[#0AA2A2]" : "text-gray-700 dark:text-gray-300"}`}>
                             Top Rated
                           </span>
                         </button>
@@ -3760,11 +3760,11 @@ export default function Home() {
                           onClick={() => toggleFilter("trusted")}
                           className={`px-4 py-3 rounded-xl border text-left transition-colors ${
                             activeFilters.has("trusted")
-                              ? "border-[#EB590E] bg-[#FFF2EB] dark:bg-green-900/20"
-                              : "border-gray-200 dark:border-gray-800 hover:border-[#EB590E]"
+                              ? "border-[#0AA2A2] bg-[#E6F7F7] dark:bg-green-900/20"
+                              : "border-gray-200 dark:border-gray-800 hover:border-[#0AA2A2]"
                           }`}>
                           <span
-                            className={`text-sm font-medium ${activeFilters.has("trusted") ? "text-[#EB590E]" : "text-gray-700 dark:text-gray-300"}`}>
+                            className={`text-sm font-medium ${activeFilters.has("trusted") ? "text-[#0AA2A2]" : "text-gray-700 dark:text-gray-300"}`}>
                             Trusted by 1000+ users
                           </span>
                         </button>
@@ -3784,11 +3784,11 @@ export default function Home() {
                           onClick={() => toggleFilter("has-offers")}
                           className={`px-4 py-3 rounded-xl border text-left transition-colors ${
                             activeFilters.has("has-offers")
-                              ? "border-[#EB590E] bg-[#FFF2EB] dark:bg-green-900/20"
-                              : "border-gray-200 dark:border-gray-800 hover:border-[#EB590E]"
+                              ? "border-[#0AA2A2] bg-[#E6F7F7] dark:bg-green-900/20"
+                              : "border-gray-200 dark:border-gray-800 hover:border-[#0AA2A2]"
                           }`}>
                           <span
-                            className={`text-sm font-medium ${activeFilters.has("has-offers") ? "text-[#EB590E]" : "text-gray-700 dark:text-gray-300"}`}>
+                            className={`text-sm font-medium ${activeFilters.has("has-offers") ? "text-[#0AA2A2]" : "text-gray-700 dark:text-gray-300"}`}>
                             Restaurants with offers
                           </span>
                         </button>
@@ -3815,7 +3815,7 @@ export default function Home() {
                     }}
                     className={`flex-1 py-3 font-semibold rounded-xl transition-colors ${
                       activeFilters.size > 0 || sortBy || selectedCuisine
-                        ? "bg-[#EB590E] text-white hover:bg-[#D94F0C]"
+                        ? "bg-[#0AA2A2] text-white hover:bg-[#088787]"
                         : "bg-gray-200 text-gray-500"
                     }`}
                     disabled={isLoadingFilterResults}>
@@ -3959,7 +3959,7 @@ export default function Home() {
                       setIsApplyingVegMode(false);
                     }, 2000);
                   }}
-                  className="w-full bg-[#EB590E] text-white font-semibold py-2.5 rounded-xl hover:bg-[#D94F0C] transition-colors mb-2 text-sm">
+                  className="w-full bg-[#0AA2A2] text-white font-semibold py-2.5 rounded-xl hover:bg-[#088787] transition-colors mb-2 text-sm">
                   Apply
                 </button>
               </div>

@@ -234,7 +234,7 @@ export default function AddMoneyModal({ open, onOpenChange, onSuccess }) {
               className="w-full h-12 text-white font-semibold text-base"
               style={{
                 background:
-                  "linear-gradient(135deg, rgba(var(--module-theme-rgb,250,2,114),0.94), var(--module-theme-color,#FA0272))",
+                  "linear-gradient(135deg, rgba(var(--module-theme-rgb,250,2,114),0.94), var(--module-theme-color,#0AA2A2))",
                 boxShadow:
                   "0 10px 20px rgba(var(--module-theme-rgb,250,2,114),0.30)",
               }}

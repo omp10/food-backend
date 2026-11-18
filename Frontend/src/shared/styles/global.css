@@ -24,26 +24,26 @@
   --card-foreground: oklch(0.2 0.05 50);
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.2 0.05 50);
-  --primary: oklch(0.7 0.15 85);
-  --primary-foreground: oklch(0.15 0.05 50);
+  --primary: #0AA2A2;
+  --primary-foreground: #ffffff;
   --secondary: oklch(0.95 0.02 90);
   --secondary-foreground: oklch(0.3 0.08 60);
   --muted: oklch(0.96 0.01 90);
   --muted-foreground: oklch(0.5 0.05 50);
-  --accent: oklch(0.92 0.08 75);
-  --accent-foreground: oklch(0.25 0.06 55);
+  --accent: #FDFEC8;
+  --accent-foreground: #075757;
   --destructive: oklch(0.577 0.245 27.325);
   --border: oklch(0.9 0.02 85);
   --input: oklch(0.95 0.01 90);
-  --ring: oklch(0.7 0.15 85);
+  --ring: #0AA2A2;
   --sidebar: oklch(0.98 0.01 90);
   --sidebar-foreground: oklch(0.2 0.05 50);
-  --sidebar-primary: oklch(0.7 0.15 85);
-  --sidebar-primary-foreground: oklch(0.15 0.05 50);
+  --sidebar-primary: #0AA2A2;
+  --sidebar-primary-foreground: #ffffff;
   --sidebar-accent: oklch(0.95 0.02 90);
   --sidebar-accent-foreground: oklch(0.3 0.08 60);
   --sidebar-border: oklch(0.9 0.02 85);
-  --sidebar-ring: oklch(0.7 0.15 85);
+  --sidebar-ring: #0AA2A2;
 }
 
 @theme inline {
@@ -79,9 +79,39 @@
   --color-sidebar-ring: var(--sidebar-ring);
   
   --color-page-bg: #ffffff;
-  --color-primary-orange: #dc2626;
+  --color-primary-orange: #0AA2A2;
+  --color-brand: #0AA2A2;
+  --color-brand-dark: #088787;
+  --color-brand-lime: #F7FC1A;
   --font-poppins: var(--font-poppins);
   --font-outfit: var(--font-outfit);
+}
+
+/* Appzeto brand: the old orange/pink brand palettes now resolve to the logo teal,
+   so every orange-* / pink-* utility follows the new theme. */
+@theme {
+  --color-orange-50: #E6F7F7;
+  --color-orange-100: #C3EDED;
+  --color-orange-200: #8FDCDC;
+  --color-orange-300: #52C6C6;
+  --color-orange-400: #22B0B0;
+  --color-orange-500: #0AA2A2;
+  --color-orange-600: #088787;
+  --color-orange-700: #076D6D;
+  --color-orange-800: #075757;
+  --color-orange-900: #064848;
+  --color-orange-950: #032B2B;
+  --color-pink-50: #E6F7F7;
+  --color-pink-100: #C3EDED;
+  --color-pink-200: #8FDCDC;
+  --color-pink-300: #52C6C6;
+  --color-pink-400: #22B0B0;
+  --color-pink-500: #0AA2A2;
+  --color-pink-600: #088787;
+  --color-pink-700: #076D6D;
+  --color-pink-800: #075757;
+  --color-pink-900: #064848;
+  --color-pink-950: #032B2B;
 }
 
 .dark {
@@ -91,8 +121,8 @@
   --card-foreground: oklch(0.985 0 0);
   --popover: oklch(0.205 0 0);
   --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.922 0 0);
-  --primary-foreground: oklch(0.205 0 0);
+  --primary: #22B0B0;
+  --primary-foreground: #ffffff;
   --secondary: oklch(0.269 0 0);
   --secondary-foreground: oklch(0.985 0 0);
   --muted: oklch(0.269 0 0);
@@ -102,10 +132,10 @@
   --destructive: oklch(0.704 0.191 22.216);
   --border: oklch(1 0 0 / 10%);
   --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.556 0 0);
+  --ring: #22B0B0;
   --sidebar: oklch(0.205 0 0);
   --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary: #22B0B0;
   --sidebar-primary-foreground: oklch(0.985 0 0);
   --sidebar-accent: oklch(0.269 0 0);
   --sidebar-accent-foreground: oklch(0.985 0 0);

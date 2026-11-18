@@ -121,7 +121,7 @@ export default function StickyCartCard() {
                   to="/user/cart"
                   className="flex-shrink-0 text-white px-4 py-2.5 md:px-5 md:py-3 rounded-lg font-semibold transition-colors"
                   style={{
-                    background: "linear-gradient(135deg, rgba(var(--module-theme-rgb,250,2,114),0.92), var(--module-theme-color,#FA0272))",
+                    background: "linear-gradient(135deg, rgba(var(--module-theme-rgb,250,2,114),0.92), var(--module-theme-color,#0AA2A2))",
                     boxShadow: "0 8px 18px rgba(var(--module-theme-rgb,250,2,114),0.28)",
                   }}
                 >

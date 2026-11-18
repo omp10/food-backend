@@ -253,7 +253,7 @@ export default function DeliveryBoyViewMap() {
 
     const colors = [
       "#3b82f6", "#10b981", "#f59e0b", "#ef4444",
-      "#8b5cf6", "#ec4899", "#06b6d4", "#84cc16",
+      "#8b5cf6", "#0AA2A2", "#06b6d4", "#84cc16",
     ]
 
     const bounds = new google.maps.LatLngBounds()

@@ -46,9 +46,9 @@ export default function TableBookingSuccess() {
             <motion.div
                 initial={{ scale: 0.5, opacity: 0 }}
                 animate={{ scale: 1, opacity: 1 }}
-                className="w-20 h-20 bg-[#FFF2EB] rounded-full flex items-center justify-center mb-6"
+                className="w-20 h-20 bg-[#E6F7F7] rounded-full flex items-center justify-center mb-6"
             >
-                <CheckCircle2 className="w-12 h-12 text-[#EB590E]" />
+                <CheckCircle2 className="w-12 h-12 text-[#0AA2A2]" />
             </motion.div>
 
             <motion.div
@@ -60,7 +60,7 @@ export default function TableBookingSuccess() {
                 <h1 className="text-3xl font-black text-gray-900">Table is Booked!</h1>
                 <p className="text-gray-500 font-medium tracking-wide italic">Restaurant will confirm your request soon</p>
                 <div className="pt-2">
-                    <span className="bg-[#FFF2EB] text-[#EB590E] px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest border border-[#EB590E]/20">
+                    <span className="bg-[#E6F7F7] text-[#0AA2A2] px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest border border-[#0AA2A2]/20">
                         BOOKING ID: {booking.bookingId}
                     </span>
                 </div>

@@ -5,7 +5,7 @@ import { motion } from "framer-motion"
 import { Card, CardHeader, CardTitle, CardContent, CardDescription } from "@food/components/ui/card"
 import { Button } from "@food/components/ui/button"
 import { getCachedSettings, loadBusinessSettings } from "@food/utils/businessSettings"
-const quickSpicyLogo = "/switcheats-logo.png"
+const quickSpicyLogo = "/appzeto-food-logo.png"
 
 export default function Home() {
   const navigate = useNavigate()
@@ -60,7 +60,7 @@ export default function Home() {
               </div>
             )}
           </div>
-          <CardTitle className="text-3xl font-bold text-center">{companyName || "SwitchEats Food"}</CardTitle>
+          <CardTitle className="text-3xl font-bold text-center">{companyName || "Appzeto Food"}</CardTitle>
           <CardDescription className="text-lg">
             Welcome to the Food Delivery Platform
           </CardDescription>
@@ -80,7 +80,7 @@ export default function Home() {
               </Button>
             </Link>
             <Link to="/restaurant/auth/sign-in" className="block">
-              <Button variant="outline" className="w-full h-24 flex flex-col items-center justify-center border-2 border-[#ff8100] hover:bg-[#ff8100]/10">
+              <Button variant="outline" className="w-full h-24 flex flex-col items-center justify-center border-2 border-[#0AA2A2] hover:bg-[#0AA2A2]/10">
                 <span className="text-2xl mb-2">??</span>
                 <span className="font-semibold">Restaurant Login</span>
               </Button>
